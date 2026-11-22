@@ -1,0 +1,49 @@
+# 岗位搜索方向配置：依据《岗位关键词.md》整理。
+# 核心目标是「AI Agent 开发」岗，按文件「实操建议」的分层顺序搜索：
+#   一组 岗位名称直搜：AI Agent 开发工程师 / AI Agent 应用开发
+#   二组 同义扩展词：大模型应用开发 / LLM 应用开发 / AI 应用开发
+#   三组 技术栈关键词：RAG / MCP / LangChain（靠 JD 正文命中，标题校验放宽）
+#   四组 相邻岗位：AI Infra / AI 平台 / 大模型算法方向
+# 文件要求「一词一搜、逐个看」，因此每个方向只用一个主查询词，不做多词混搜。
+#
+# quota 为每次运行该方向的目标收录条数。
+# 合计目标 20 条，落在「同日多次运行、每次新增 10-30 条」的区间内（见 run_daily 校验）。
+# 同一 job_id 抓过即登记去重库，同日重跑只会补充新岗位，不会产生重复条目。
+directions:
+  # 一组：核心岗位名称直搜
+  - key: agent_dev
+    name: AI Agent开发
+    query: AI Agent 开发
+    quota: 6
+    include: [Agent, 智能体, 大模型应用, AI应用, LLM, 应用开发, RAG, MCP, 工具调用, 编排]
+    exclude: [销售, 售前, 运营, 讲师, 培训, 客服, 互联网/AI]
+
+  # 二组：同义扩展词（大模型应用开发是 Agent 岗最常见的上位词）
+  - key: llm_app
+    name: 大模型应用开发
+    query: 大模型应用开发
+    quota: 5
+    include: [大模型, LLM, 应用开发, Agent, 智能体, RAG, 应用, 落地, 架构]
+    exclude: [销售, 售前, 运营, 讲师, 培训, 客服, 互联网/AI]
+
+  # 二组：中文叫法补漏（智能体 / AI 智能体）
+  - key: agent_zh
+    name: 智能体开发
+    query: 智能体
+    quota: 5
+    include: [智能体, Agent, 大模型, AI, 应用, 编排]
+    exclude: [销售, 售前, 运营, 讲师, 培训, 客服, 互联网/AI]
+
+  # 三组 + 四组：技术栈与相邻岗位（靠 JD 正文命中，标题校验放宽以免误杀）
+  - key: tech_adjacent
+    name: 技术栈与相邻岗位
+    query: RAG
+    quota: 4
+    include: [大模型, LLM, Agent, 智能体, AI, 算法, 应用, 检索, 知识库, RAG, MCP, LangChain, Infra, 平台]
+    exclude: [销售, 售前, 运营, 讲师, 培训, 客服, 互联网/AI]
+
+# 已确认的四条规则
+allow_backfill: false          # 某方向不足时不跨方向补位，缺口如实记日志
+company_daily_limit: 1         # 同一公司当日最多 1 条
+skip_fetched_forever: true     # 抓过的岗位（无论是否入表）当天/次日都不再抓取
+drop_suspicious: true          # 真实性判断为"可疑"的岗位不入表，但仍记入去重库

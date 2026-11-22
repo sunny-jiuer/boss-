@@ -1,0 +1,367 @@
+{
+  "started": "2026-11-22T11:22:00",
+  "finished": "2026-11-22T11:30:18",
+  "elapsed_seconds": 497.9,
+  "total_accepted": 3,
+  "directions": [
+    {
+      "direction": "AI Agent开发",
+      "quota": 6,
+      "counters": {
+        "search_raw": 15,
+        "filtered": 6,
+        "detail_ok": 6,
+        "accepted": 1,
+        "gap": 5,
+        "written": 1
+      },
+      "accepted": [
+        {
+          "title": "AI agent 开发",
+          "company": "北京涛峰资产管理有限公司",
+          "quality": 94,
+          "authenticity": "可信"
+        }
+      ],
+      "rejected": [
+        {
+          "job_id": "a033d233ee8c8fc10nx93NS5E1JQ",
+          "title": "AI Agent开发",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "32d5f4884e760d890nxy3tW-GFdX",
+          "title": "AI Agent 开发",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "3cab1c78d98da18f0nxz3N65FFdX",
+          "title": "AI Agent 开发工程师",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "2c698554ab18b7f10nxz3N-7GFFX",
+          "title": "H99381岗 AI Agent开发-武汉",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "2a324b86950745ec0nV-0tS8FFVU",
+          "title": "AI Agent开发(J10563)",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "77dc199fb103a2ed0nN_2dS7EltT",
+          "title": "AI Agent开发",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "d4c930c6c47ab27d0n1609i0FFpZ",
+          "title": "H99359岗 AI Agent开发",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "860e189dbbb8d87c0nJ82dy0EltT",
+          "title": "AI Agent开发",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "b7c3298b0cba9f1c0nx-09y_EFpS",
+          "title": "AI Agent服务端研发工程师 - 开发者服务",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "f73f378ca31dcb530nB_2925EVpU",
+          "title": "AI agent开发",
+          "reason": "硬门槛未过：学历要求"
+        },
+        {
+          "job_id": "dfa0a894fd938a090nB409--EFpV",
+          "title": "AI Agent软件开发岗-无经验可培养",
+          "reason": "硬门槛未过：硬门槛"
+        },
+        {
+          "job_id": "683aed50abe3145b0nFz2ty1EFVR",
+          "title": "AI  agent开发",
+          "reason": "硬门槛未过：经验要求"
+        },
+        {
+          "job_id": "32a0951493b7866c0nF93tu1FlFU",
+          "title": "AI agent开发",
+          "reason": "硬门槛未过：经验要求、公司运营年限"
+        },
+        {
+          "job_id": "3ae7979ce6fe8e050nxz3dm1FFVX",
+          "title": "AI Agent 全栈开发工程师",
+          "reason": "硬门槛未过：经验要求"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "direction": "大模型应用开发",
+      "quota": 5,
+      "counters": {
+        "search_raw": 15,
+        "filtered": 9,
+        "detail_ok": 8,
+        "accepted": 1,
+        "gap": 4,
+        "written": 1
+      },
+      "accepted": [
+        {
+          "title": "大模型应用开发工程师 (Agent方向)",
+          "company": "外企德科数字技术有限公司",
+          "quality": 94,
+          "authenticity": "可信"
+        }
+      ],
+      "rejected": [
+        {
+          "job_id": "0bad71e54045770c0nJz3d65EFJX",
+          "title": "大模型应用开发",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "87cb2bc04155ce640nd92N24GFZU",
+          "title": "大模型应用开发",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "404f2f5764f61d7a0nd63dq_FFJQ",
+          "title": "大模型应用开发工程师",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "0701a291254601580nJ709i1GFJW",
+          "title": "AI Agent 开发\\大模型应用开发（nb）",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "96391e6327df99850nJ-0tW8FFBY",
+          "title": "大模型应用开发工程师",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "88e0b28739d3479d0nx-09i_F1pW",
+          "title": "大模型应用开发工程师（国网）",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "234a827922c5d52d0nJz2dS8ElBY",
+          "title": "AI大模型应用专员(欢迎转行/不强制开发经验",
+          "reason": "硬门槛未过：经验要求、公司运营年限"
+        },
+        {
+          "job_id": "26ae146b54ef64170nxz09q0EVtQ",
+          "title": "AI应用开发实习工程师（大模型 / Agent）",
+          "reason": "硬门槛未过：经验要求"
+        },
+        {
+          "job_id": "83510ecd6881735503Vy3ty1FVpQ",
+          "title": "大模型应用开发实习生",
+          "reason": "硬门槛未过：经验要求"
+        },
+        {
+          "job_id": "d1ef75a61f3f5a2c0nd-2ti1ElNR",
+          "title": "AI大模型应用开发实习生",
+          "reason": "硬门槛未过：经验要求"
+        },
+        {
+          "job_id": "4a8974be090aa7a003x50929ElZW",
+          "title": "大模型应用开发",
+          "reason": "硬门槛未过：硬门槛"
+        },
+        {
+          "job_id": "a7649ba4286ea53a1HF529S6GVBR",
+          "title": "AI大模型应用开发工程师（应届硕士毕业生）",
+          "reason": "硬门槛未过：硬门槛"
+        },
+        {
+          "job_id": "2fc9d9bbe2061796031-3Ny4EFtU",
+          "title": "AI大模型应用开发工程师",
+          "reason": "硬门槛未过：经验要求"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "direction": "智能体开发",
+      "quota": 5,
+      "counters": {
+        "search_raw": 15,
+        "filtered": 6,
+        "detail_ok": 6,
+        "accepted": 0,
+        "gap": 5
+      },
+      "accepted": [],
+      "rejected": [
+        {
+          "job_id": "a5b35e88fecad39e0nxz3tu-GFdX",
+          "title": "AI智能体开发",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "746b0f675aaa47cc0nVz09u9E1RX",
+          "title": "智能体管培生 AI",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "dc9a831aca0ab63a0nNy3tq8GFdZ",
+          "title": "高新聘ai智能体工程师",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "23253d2120de281f0n1639-4ElVQ",
+          "title": "智能体开发（线上面试）",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "7acf122af68a0c3b0n162t67F1FV",
+          "title": "智能体工程师",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "cc3789a21b0616570nxy0961EVtZ",
+          "title": "AI智能体搭建师(电商/企业应用方向)",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "01c8b0c5954332b00n160t24GVJW",
+          "title": "AI 产品经理（智能体平台）",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "a72efef66561017a0nxy2tm_GFJR",
+          "title": "AI智能体销售（实习生）",
+          "reason": "命中排除词"
+        },
+        {
+          "job_id": "2f3d517f1a9b5e250nxy2dm4GVBZ",
+          "title": "企业AI智能体+带薪培训+可接受小白",
+          "reason": "命中排除词"
+        },
+        {
+          "job_id": "d45a26bdbf920ff80nxy2dW1EVRV",
+          "title": "北京智能体工程师",
+          "reason": "硬门槛未过：经验要求、公司运营年限"
+        },
+        {
+          "job_id": "cea121779cfb3adc0nxz0tW0FFNR",
+          "title": "Ai智能体开发工程师",
+          "reason": "硬门槛未过：经验要求"
+        },
+        {
+          "job_id": "36cf4137436e2fa50nx-2NW5FVdX",
+          "title": "智能体开发专员",
+          "reason": "硬门槛未过：经验要求"
+        },
+        {
+          "job_id": "3b5a9998bd2483000nx-2dS5FFZQ",
+          "title": "AI应用全栈工程师（Agent智能体开发）",
+          "reason": "硬门槛未过：经验要求、公司运营年限"
+        },
+        {
+          "job_id": "21b5933db6b8d85e0nJ60tW0GFFR",
+          "title": "AI智能体开发",
+          "reason": "硬门槛未过：经验要求"
+        },
+        {
+          "job_id": "16ebb5671c19dc100nxy09m8F1VS",
+          "title": "人工智能 AI智能体 TOB/G大客户招商经理",
+          "reason": "硬门槛未过：经验要求"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "direction": "技术栈与相邻岗位",
+      "quota": 4,
+      "counters": {
+        "search_raw": 15,
+        "filtered": 8,
+        "detail_ok": 7,
+        "accepted": 1,
+        "gap": 3,
+        "written": 1
+      },
+      "accepted": [
+        {
+          "title": "AI应用开发工程师｜LLM Agent / RAG方向",
+          "company": "朗姿医疗管理集团有限公司",
+          "quality": 89,
+          "authenticity": "可信"
+        }
+      ],
+      "rejected": [
+        {
+          "job_id": "e24c18e93263d2c70nx43Nq4FFNR",
+          "title": "评测质控（项目助理）-AI办公/rag",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "e572a471154cbe910nxz3Nu1F1VW",
+          "title": "AI 智能体交付工程师（Dify/Agent/RAG）",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "447fed7dfa69facc0nN53di5FVZQ",
+          "title": "AI应用工程师（大模型 / Agent / RAG）",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "104f204c365117f80nxz3dS7ElJY",
+          "title": "AI应用工程师（大模型/RAG/智能体方向）",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "3056286140076a7b0nxy0ti1GFBX",
+          "title": "rag应用开发",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "277a199ef6d9160e0nN53d-7GVRU",
+          "title": "招人｜企业 AI 知识库架构与 RAG 检索优化",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "27d5497e25d979dc0nxy29u5EFFU",
+          "title": "RAG知识库研发工程师",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "79775699bb33a9e10nx709S9FFVZ",
+          "title": "AI技术支持工程师",
+          "reason": "硬门槛未过：职位名方向、经验要求"
+        },
+        {
+          "job_id": "4020c8ab15fcca360nx839i8FFFZ",
+          "title": "AI智能体开发工程师（LLM/Agent/RAG）",
+          "reason": "硬门槛未过：经验要求"
+        },
+        {
+          "job_id": "0342c59a511257170nN73t27FlZQ",
+          "title": "AI 应用工程师（Agent  / RAG 企业知识库）",
+          "reason": "硬门槛未过：经验要求"
+        },
+        {
+          "job_id": "2394ac3fb933c5170nJ7392_EVFX",
+          "title": "AI 应用工程师（Agent/RAG/Python）",
+          "reason": "硬门槛未过：经验要求、公司运营年限"
+        },
+        {
+          "job_id": "c1df54287f8567b203F939m0F1VX",
+          "title": "大模型AI 应用研发RAG模式模型训练",
+          "reason": "硬门槛未过：经验要求"
+        },
+        {
+          "job_id": "02f53023c3e0ea430nN83dW0E1VS",
+          "title": "AI训练师（RAG/文本/语音方向）",
+          "reason": "硬门槛未过：职位名方向、经验要求"
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

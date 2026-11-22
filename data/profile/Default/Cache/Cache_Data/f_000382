@@ -1,0 +1,2078 @@
+<!DOCTYPE html>
+<!--[if lt IE 7 ]><html class="ie ie6"><![endif]-->
+<!--[if IE 7 ]><html class="ie ie7"><![endif]-->
+<!--[if IE 8 ]><html class="ie ie8"><![endif]-->
+<!--[if IE 9 ]><html class="ie9"><![endif]-->
+<!--[if (gt IE 9)|!(IE)]><!--><html class="standard"><!--<![endif]-->
+
+    <head>
+        <meta charset="utf-8">
+        <title>「得力集团招聘」-BOSS直聘</title>
+<script src="https://static.zhipin.com/assets/sdk/apm/patas.2.3.0.min.js" crossorigin="anonymous"></script>
+<script>
+    try {
+        function getCookieValue(name) {
+            var match = document.cookie.match(new RegExp('(?:^|;\\s*)' + name + '=([^;]*)'));
+            return match ? decodeURIComponent(match[1]) : '';
+        }
+
+        var __aValue = getCookieValue('__a');
+        var isProd = window.location.host.indexOf('.zhipin.com') !== -1 && window.location.host.indexOf('pre-www.zhipin.com') === -1;
+
+        window.APM &&window.APM.init({
+            appKey: isProd ? 'ObsSRskiryhn60pf' : '4Dcq7jBIr5VWWi1Q',
+            bizType: 'zhipin_web_geek_jsp',
+            isBizResponseError: (response,metrics) => false,
+            hasSkeleton: false,
+            extraData: {
+                buildVersion: '',
+                staticPath: 'https://static.zhipin.com/zhipin-geek-seo/v5496',
+                kaUid: localStorage.getItem('ka-uid'),
+                deviceId: __aValue,
+            },
+            ignoreErrors: [
+                'ResizeObserver',
+                'Script error',
+                'Unexpected token',
+            ], //需要忽略的错误，支持字符串或正则表达式(https://zhishu.zhipin.com/wiki/4qwXA47VQMg)
+            // 需要忽略的文件
+            ignoreSources: [
+                '后羿采集器',
+                /program files/i,
+                /^(.*-extension:\/\/)/, // 浏览器插件
+                'geetest',
+                'cstaticdun',
+            ],
+            // 需要忽略的控制台报错
+            ignoreConsoleErrorPatterns: [
+                '终止请求',
+                '拒绝访问。',
+                'Request aborted',
+                'Network Error',
+                'timeout of 60000ms exceeded',
+                'SecurityError',
+                'Request failed'
+            ], // 过滤不需要上报的console.error
+            ignoreUrls:[] // 需要忽略的接口
+        });
+    } catch (e) {}
+</script>
+
+<script>
+    window.kaConfig = {
+        openKaToWarlockAdaptor: true,
+        stopAutoSendPV: false,
+        appname: 'zhipin_web_geek_jsp',
+        uid: (window._PAGE && (window._PAGE.uid || window._PAGE.userId)) || '',
+        topicId: 'zhipin_geek_pc65A80B97CB4C27FA8F',
+    }
+</script>
+
+<script>
+    function loadLastbackScript() {
+        var fallbackScript = document.createElement('script')
+        fallbackScript.src = 'https://logapi.zhipin.com/dap/jssdk/warlockdata.min.2.2.15.js'
+
+        fallbackScript.onerror = function () {
+        }
+        fallbackScript.onload = function () {
+            // 重新初始化
+            initWarlockData()
+        }
+        // 将备用脚本插入<head>，开始加载
+        document.head.appendChild(fallbackScript)
+    }
+    function loadFallbackScript() {
+        var fallbackScript = document.createElement('script')
+        fallbackScript.src = 'https://z.zhipin.com/assets/zhipin/sdk/datastar/warlockdata.min.2.2.15.js'
+
+        fallbackScript.onerror = function () {
+            // 注意：此步骤为有必要时再加就行
+            loadLastbackScript()
+        }
+        fallbackScript.onload = function () {
+            // 重新初始化
+            initWarlockData()
+        }
+        // 将备用脚本插入<head>，开始加载
+        document.head.appendChild(fallbackScript)
+    }
+
+    function initWarlockData() {
+        var isProd = window.location.host.indexOf('.zhipin.com') !== -1 && window.location.host.indexOf('pre-www.zhipin.com') === -1;
+        var serverUrl = isProd
+            ? 'https://shink.zhipin.com/wapi/dapCommon/json'
+            : 'https://boss-m-qa.weizhipin.com/wapi/dapCommon/json'
+
+        // 初始化埋点信息测试
+        var props = {
+            server_url: serverUrl,
+            token: 'zhipin_geek_pc65A80B97CB4C27FA8F', // 埋点新干线页面查看应用信息获取
+            // app_ver: '1.0.0', // 项目版本，如果没有也可以不设置
+            app_name: 'zhipin_web_geek_jsp', // 项目名称
+            auto_track_page_view: false, // 收集PageView 事件
+            auto_track_web_click: false, // 收集WebClick事件
+            track_ka: true,
+            max_string_length: 10000,
+            env: isProd ? 'prod' : 'dev', // 项目所在环境 dev 或者 prod，默认值是：prod
+        }
+        try {
+            window.Warlock && window.Warlock.init(props)
+            console.log('%c数星埋点初始化成功', 'color: #00bebd')
+        } catch (e) {
+            console.log('数星埋点初始化失败', e)
+        }
+    }
+</script>
+
+<link id="warlock-script"
+        rel="preload"
+        as="script"
+        crossorigin="anonymous"
+        href="https://static.zhipin.com/assets/sdk/warlock/warlockdata.min.2.2.15.js"
+        onerror="loadFallbackScript()" />
+<script crossorigin="anonymous"
+        src="https://static.zhipin.com/assets/sdk/warlock/warlockdata.min.2.2.15.js"
+        onload="initWarlockData()">
+</script>        <meta name="keywords" content="得力集团,得力集团招聘"/>
+        <meta name="description" content="BOSS直聘为求职者提供2026年最新得力集团招聘，更有得力集团的公司简介、公司地址、产品介绍、公司环境、CEO高管资料以及在线的BOSS们，得力集团正在线直聘164条职位，找工作就登录BOSS直聘网站或APP，直接与Boss开聊吧！"/>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+        <link rel="shortcut icon" href="https://static.zhipin.com/favicon.ico">
+        <script src="https://img.bosszhipin.com/static/zhipin/geek/sdk/browser-check-v2.js" crossorigin="anonymous" async></script>
+        <link href="https://static.zhipin.com/zhipin-geek-seo/v5496/web/geek/css/main.css" crossorigin="anonymous" type="text/css" rel="stylesheet">
+        <meta name="applicable-device" content="pc">
+        <link rel="canonical" href="https://www.zhipin.com/gongsi/2b641237f5d49a280X162Ny0.html">
+        <link rel="alternate" media="only screen and(max-width: 640px)" href="https://m.zhipin.com/gongsi/2b641237f5d49a280X162Ny0.html" >
+        <meta property="bytedance:lrDate_time" content="2026-11-16T17:34:04+08:00"/>
+        <meta property="bytedance:updated_time" content="2026-11-16T17:34:04+08:00"/>
+        <script type="text/javascript">
+            var _brandInfo = {
+                brand_id: '2b641237f5d49a280X162Ny0'
+            };
+        </script>
+    </head>
+
+<body class="company-body-wrapper" data-pv="cpc_zhipin_company_introduce">
+
+    <div id="vrWrap">
+        <i class="vr-icon-btn vr-btn-prev"></i>
+        <i class="vr-icon-btn vr-btn-next"></i>
+        <i class="vr-icon-btn vr-btn-cancel"></i>
+        <span class="page-info">第<span class="page-num"></span>页， 总共<span class="page-count"></span>页</span>
+        <iframe class="VRIfram" src="" frameborder="0"></iframe>
+    </div>
+
+    <div id="wrap">
+<script>
+    var staticPath = 'https://static.zhipin.com/v2';
+    _PAGE = {
+        checkMobileUrl: "/registe/sendSms.json",
+        regMobileUrl: "/registe/save.json",
+        loginMobileUrl: "/login/phone.json",
+        loginAccountUrl: "/login/account.json",
+        getRandomKeyUrl: "/captcha/randkey.json",
+        verifyImgUrl: "/captcha/?randomKey={randomKey}",
+        getPositionUrl: "/user/position.json",
+        homeRedirectUrl: "",
+        citySiteName:"全国站",
+        citySiteCode:"100010000",
+        skillsUrl: "/common/data/positionSkill",
+        isLogin: false,
+        identity: -1
+    }
+</script>
+<div id="header" class="header-v2" >
+    <style>
+        #header .header-login-btn{ position: relative; }
+        #header .header-login-btn:hover .header-login-desc{ display: block; }
+        #header .header-login-btn:hover:after{
+            content: ' ';
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: -12px;
+            height: 12px;
+            z-index: 1;
+            background: transparent;
+        }
+        #header .header-login-desc{
+            display: none;
+            position: absolute;
+            left: 50%;
+            top: 34px;
+            margin-left: -114px;
+            background: #FFFFFF;
+            box-shadow: 0px 16px 40px 0px rgba(153,153,153,0.3), 0px 2px 10px 0px rgba(0,0,0,0.08);
+            z-index: 2;
+            font-size: 14px;
+            text-align: left;
+            padding: 16px 18px;
+            border-radius: 8px;
+            box-sizing: border-box;
+            font-weight: normal;
+        }
+        #header .header-login-desc:before{
+            content: ' ';
+            position: absolute;
+            left: 50%;
+            margin-left: -4px;
+            top: -8px;
+            width: 0;
+            height: 0;
+            border-top: 4px solid transparent;
+            border-left: 4px solid transparent;
+            border-right: 4px solid transparent;
+            border-bottom: 4px solid #fff;
+        }
+        #header .header-login-desc .login-desc-title{
+            font-weight: 500;
+            color: #333333;
+            line-height: 20px;
+            display: block;
+        }
+        #header .header-login-desc .login-desc-list{
+            margin-top: 4px;
+        }
+        #header .header-login-desc .login-desc-list li{
+            margin: 8px 0 0 0;
+            display: block;
+            font-size: 13px;
+            color: #333333;
+            text-align: left;
+            height: 26px;
+            line-height: 26px;
+        }
+        #header .header-login-desc .login-desc-list .login-desc-icon{
+            display: inline-block;
+            height: 26px;
+            width: 26px;
+            margin-right: 8px;
+            vertical-align: middle;
+            background: url(https://img.bosszhipin.com/static/file/2022/7rf2cut4bc1669274264900.png) 0 0 / 26px auto no-repeat;
+        }
+        #header .header-login-desc .login-desc-list .login-desc-icon.desc-icon-chat{
+            background-position: 0 0;
+        }
+        #header .header-login-desc .login-desc-list .login-desc-icon.desc-icon-match{
+            background-position: 0 -26px;
+        }
+        #header .header-login-desc .login-desc-list .login-desc-icon.desc-icon-info{
+            background-position: 0 -52px;
+        }
+        #header .header-resume-new .header-resume-tip{
+            z-index: 2;
+            display: none;
+        }
+        #header .header-resume-new a:hover .header-resume-tip{
+            display: none;
+        }
+        #header .header-nav-group{
+            margin: 0 5px;
+            float: none;
+        }
+        #header .header-nav-group li{
+            margin: 0;
+            position: relative;
+        }
+        #header .header-nav-group .header-nav-dot{
+            display: inline-block;
+            width: 2px;
+            height: 2px;
+            border-radius: 100%;
+            background: #fff;
+            vertical-align: middle;
+        }
+        #header .user-nav .header-login-btn{
+            vertical-align: middle;
+        }
+        #header .user-nav .nav-resume-tools{
+            display: inline-block;
+            vertical-align: middle;
+        }
+        #header .user-nav .nav-resume-tools > a{
+            display: inline-block;
+            font-weight: 500;
+            color: #FFFFFF;
+            line-height: 20px;
+            height: auto;
+            padding: 3px 7px;
+            vertical-align: middle;
+            border-radius: 4px;
+            margin-right: 8px;
+            border: 1px solid transparent;
+        }
+        #header .user-nav .nav-resume-tools > a:hover{
+            color: #fff;
+            background: rgba(255, 255, 255, 0.2);
+        }
+        #header .user-nav .nav-resume-tools:hover .nav-resume-box{
+            display: block;
+        }
+        #header .user-nav .nav-resume-box{
+            display: none;
+            position: absolute;
+            top: 49px;
+            right: 0;
+            z-index: 1;
+            padding: 4px;
+            background: #FFFFFF;
+            box-shadow: 0px 4px 16px 0px rgba(0,0,0,0.08);
+            border-radius: 8px;
+            border: 1px solid #EDEDED;
+        }
+        #header .user-nav .nav-resume-box ul{
+            overflow: hidden;
+        }
+        #header .user-nav .nav-resume-box li{
+            display: block;
+            float: left;
+            text-align: center;
+            width: 120px;
+            margin: 4px;
+            border-radius: 8px;
+        }
+        #header .user-nav .nav-resume-box li a{
+            border: 1px solid transparent;
+            transition: all 0.2s linear;
+            border-radius: 8px;
+        }
+        #header .user-nav .nav-resume-box li:hover a{
+            border: 1px solid transparent;
+            border: 1px solid rgba(0,190,189,0.5);
+        }
+        #header .user-nav .nav-resume-box li:hover span{
+            color: #00A6A7;
+        }
+        #header .user-nav .header-resume-new + .nav-resume-box .resume-box-update{
+            display: block;
+        }
+        #header .user-nav .nav-resume-box .resume-box-update{
+            display: none;
+
+        }
+
+        #header .user-nav .nav-resume-box li.resume-box-boss{
+            background: linear-gradient(180deg, #CCDDFF 0%, rgba(255,255,255,0) 100%);
+        }
+        #header .user-nav .nav-resume-box li.resume-box-geek{
+            background: linear-gradient(180deg, #FFE4C2 0%, rgba(255,255,255,0) 100%);
+        }
+        #header .user-nav .nav-resume-box li.resume-box-geek a:before{
+            background-position: 0 -60px;
+        }
+        #header .user-nav .nav-resume-box li.resume-box-upload a:before{
+            background-position: 0 -120px;
+        }
+        #header .user-nav .nav-resume-box li.resume-box-update{
+            position: relative;
+            background: linear-gradient(180deg, #CCDDFF 0%, rgba(255,255,255,0) 100%);
+        }
+        #header .user-nav .nav-resume-box li.resume-box-update:after{
+            content: '解析成功';
+            position: absolute;
+            z-index: 1;
+            top: 0;
+            right: 0;
+            font-size: 12px;
+            background: rgba(0, 166, 167, 0.1);
+            display: inline-block;
+            padding: 2px 4px;
+            line-height: 16px;
+            background: #00BEBD;
+            border-radius: 0px 8px 0px 8px;
+            color: #fff;
+        }
+        #header .user-nav .nav-resume-box li.resume-box-update a:before{
+            background-position: 0 -180px;
+        }
+        #header .user-nav .nav-resume-box li.resume-box-template{
+            background: linear-gradient(179.99998deg, #BFFC81 0%, rgba(255, 255, 255, 0.00) 100%);
+        }
+        #header .user-nav .nav-resume-box li.resume-box-template a:before {
+            background-position: 0 -300px;
+        }
+        #header .user-nav .nav-resume-box li.resume-box-resume{
+            background: linear-gradient(180deg, #A6FFE7 0%, rgba(255,255,255,0) 100%);
+        }
+        #header .user-nav .nav-resume-box li.resume-box-resume a:before{
+            background-position: 0 -240px;
+        }
+        #header .user-nav .nav-resume-box li.resume-box-upload{
+            background: linear-gradient(180deg, #A4E5FF 0%, rgba(255,255,255,0) 100%);
+        }
+        #header .user-nav .nav-resume-box li a{
+            display: block;
+            padding: 20px 0 10px;
+        }
+        #header .user-nav .nav-resume-box li a:before{
+            content: ' ';
+            display: block;
+            margin: 0 auto;
+            width: 60px;
+            height: 60px;
+            background: url(https://img.bosszhipin.com/static/file/2024/39ljdu0g591731901179280.png.webp) 0 0 / 60px auto no-repeat;
+        }
+        #header .user-nav .nav-resume-box li span{
+            display: block;
+            font-size: 14px;
+            font-weight: 500;
+            color: #222222;
+            line-height: 20px;
+            margin-top: 12px;
+            transition: all 0.2s linear;
+        }
+        #header .user-nav .nav-resume-box li p{
+            font-size: 12px;
+            color: #999999;
+            line-height: 17px;
+            margin-top: 4px;
+        }
+        #header .user-nav .nav-resume-box li.resume-box-ai{
+            position: relative;
+            background: url(https://img.bosszhipin.com/static/file/2024/vezhctu8m51724673254140.png.webp) 0 0 / 128px no-repeat;
+        }
+        #header .user-nav .nav-resume-box li.resume-box-ai a {
+            padding-top: 80px;
+        }
+        #header .user-nav .nav-resume-box li.resume-box-ai a::before {
+            display: none;
+        }
+        #header.header-v2 {
+            background: url(https://img.bosszhipin.com/static/zhipin/geek/982401352937125536.png.webp) 0 0 / 100% 49px no-repeat #202329;
+        }
+    </style>
+    <div class="inner home-inner">
+        <div class="logo">
+            <a href="https://www.zhipin.com/" ka="header-home-logo" title="BOSS直聘"><span>BOSS直聘</span></a>
+        </div>
+        <div class="nav">
+            <ul>
+                <li class=""><a ka="header-home" href="https://www.zhipin.com/">首页</a></li>
+                    <li class=""><a ka="header-jobs" href="https://www.zhipin.com/web/geek/jobs">职位</a></li>
+                <ul class="header-nav-group">
+                    <li class="cur"><a ka="header_brand" href="https://www.zhipin.com/gongsi/">公司</a></li>
+                </ul>
+                <ul class="header-nav-group">
+                    <li class=""><a class="nav-school-new" ka="tab_school_recruit_click" href="https://www.zhipin.com/school/">校园</a></li>
+                    <span class="header-nav-dot"></span>
+                    <li class=""><a class="nav-overseas-new" ka="tab_overseas_click" data-overseas-ip="false" href="https://www.zhipin.com/returnee_jobs/">海归</a></li>
+                </ul>
+                <li class=""><a ka="header-app" href="https://app.zhipin.com/">APP</a></li>
+                <li class=""><a class="nav-find" ka="header-find" href="https://youle.zhipin.com/recommend/selected/">有了</a></li>
+                    <li class=""><a ka="header-overseas" href="https://www.zhipin.com/overseas/">海外</a></li>
+                <li class=""><a class="nav-barrier-free" ka="header-barrier-free" href="https://www.zhipin.com/accessible_job/">无障碍专区</a></li>
+            </ul>
+        </div>
+            <div class="nav-search search-box">
+                <form action="https://www.zhipin.com/job_detail/" method="get" target="_blank">
+                    <div class="search-form-con">
+                        <p class="ipt-wrap"><input ka="search-job-query" name="query" type="text" class="ipt-search" autocomplete="off" maxlength="50" placeholder="搜索职位、公司"/></p>
+                    </div>
+                    <input type="hidden" name="city" class="city-code" value=""/>
+                    <input type="hidden" name="source" value="8">
+                    <button type="submit" ka="search-job-top" class="btn btn-search">搜索</button>
+                    <div class="suggest-result">
+                        <ul></ul>
+                    </div>
+                </form>
+            </div>
+        <div class="user-nav">
+                <!--未登录-->
+                <div class="btns">
+                    <span class="nav-resume-tools">
+                        <a href="https://www.zhipin.com/web/user/?intent=1" rel="nofollow" class="link-scan" ka="header-boss" title="我要招聘">我要招聘</a>
+                        <a href="https://www.zhipin.com/web/user/?intent=0" rel="nofollow" ka="header-geek" class="link-sign-resume" title="找工作BOSS直聘直接谈">我要找工作</a>
+                        <div class="nav-resume-box">
+                            <ul>
+                                <li class="resume-box-boss">
+                                    <a href="https://www.zhipin.com/web/user/?intent=1" rel="nofollow" ka="resume_box_boss">
+                                        <span>我要招聘</span>
+                                        <p>人才匹配度高</p>
+                                    </a>
+                                </li>
+                                <li class="resume-box-geek">
+                                    <a href="https://www.zhipin.com/web/user/?intent=0" rel="nofollow" ka="resume_box_geek">
+                                        <span>我要找工作</span>
+                                        <p>各大行业职位任选</p>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </span>
+                    <a href="https://www.zhipin.com/web/user/" ka="header-login" class="btn btn-outline header-login-btn">登录/注册
+                        <div class="header-login-desc">
+                            <span class="login-desc-title">登录注册后可以：</span>
+                            <ul class="login-desc-list">
+                                <li><span class="login-desc-icon desc-icon-chat"></span>找工作，直接谈，找得快</li>
+                                <li><span class="login-desc-icon desc-icon-info"></span>招人，匹配更精准，招得准</li>
+                            </ul>
+                        </div>
+                    </a>
+                </div>
+        </div>
+    </div>
+</div>        <div id="main" class="company-new">
+
+
+    <div class="company-banner " style="">
+        <div class="inner home-inner">
+            <div>
+    <div class="company-stat">
+            <span><a href="/gongsi/job/2b641237f5d49a280X162Ny0.html" ka="all-jobs-top"><b>164</b>在招职位</a></span><span><b>52</b>位BOSS</span>
+        <div class="op">
+        </div>
+    </div>
+    <div class="info-primary">
+        <img src="https://img.bosszhipin.com/beijin/mcs/banner/4eb96e49d1c9ed75a2a02db0b5c0f398cfcd208495d565ef66e7dff9f98764da.jpg?x-oss-process=image/resize,w_120,limit_0" alt="得力集团LOGO" class="fl"/>
+        <div class="info">
+                <h1 class="name">得力集团<i class="icon-brand"></i><div class="icon-focus " ka="gongsi_job_focus_click">收藏</div></h1>
+                <p>未融资<em class="dolt"></em>10000人以上<em class="dolt"></em><a href="/i100504/" title="进出口贸易行业招聘信息" class="industry-link">进出口贸易</a></p>
+        </div>
+    </div>
+            </div>
+
+            <div class="smallbanner notag" style="display: none;">
+                <div class="smallbanner-content">
+    <div class="company-stat">
+        <div class="op">
+        </div>
+    </div>
+    <div class="info-primary">
+        <img src="https://img.bosszhipin.com/beijin/mcs/banner/4eb96e49d1c9ed75a2a02db0b5c0f398cfcd208495d565ef66e7dff9f98764da.jpg?x-oss-process=image/resize,w_120,limit_0" alt="得力集团LOGO" class="fl"/>
+        <div class="info">
+                <span class="name">得力集团<i class="icon-brand"></i></span>
+        </div>
+    </div>
+    <div class="company-tab">
+            <a href="/gongsi/2b641237f5d49a280X162Ny0.html" ka="company-intro" class="cur">公司简介</a>
+        <a href="/gongsi/job/2b641237f5d49a280X162Ny0.html" ka="company-jobs" class="">招聘职位(164)</a>
+    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="company-tab">
+            <a href="/gongsi/2b641237f5d49a280X162Ny0.html" ka="company-intro" class="cur">公司简介</a>
+        <a href="/gongsi/job/2b641237f5d49a280X162Ny0.html" ka="company-jobs" class="">招聘职位(164)</a>
+    </div>
+
+                <div class="company-hotjob ">
+                    <div class="inner home-inner">
+                        <h3><a href="/gongsi/job/2b641237f5d49a280X162Ny0.html" class="more" ka="all-jobs-hot">查看全部164个职位</a>热招职位</h3>
+                        <ul>
+                                <li>
+                                    <a href="/job_detail/46db1bbb764acce30nN53965FldQ.html" data-lid="9ybQfSeGeZC.search.1" data-jid="46db1bbb764acce30nN53965FldQ" target="_blank" ka="hot-job-1">
+                                        <div class="info-primary">
+                                            <div class="name"><span class="salary"></span><b>得力27届校招-销售储备-山东</b><div class="info-detail"></div></div>
+                                            <div class="info-primary-bottom">
+                                                <p class="tag-list">
+                                                    <span class="tag-list-item">经验不限</span>
+                                                    
+                                                    
+                                                    <span class="tag-list-item">本科</span>
+                                                    
+                                                </p>
+                                                <span class="company-location">济南</span>
+                                                <button class="btn btn-startchat" ka="hot-job-1-chat" href="javascript:;"
+                                                        data-url="/wapi/zpgeek/friend/add.json?securityId=cQ5NXu0aSpCZ0-y1O5b84JdoY6BqWKQ6ThXtmTfa6Cqu3EWol8LORH2kdsQ11UeJIBm29rViyyEaKbUweRFtxHX8WRZWLfWhpF7COfA-S20ma0yxb9Fz_1sp6il_l3P7j8SrOf5tOKnzG9pL3_YwURhOsVOE6VEnhzX8ABXJhs6ea2Pb2KULhgCbbAPgucU1jQpBtAPc7N4Xz2FUinXw8eHT8RC33VEIO-UP5jfZ25QG35yp5qbfBfqtVg-lQV8v7A~~&jobId=46db1bbb764acce30nN53965FldQ&lid=9ybQfSeGeZC.search.1"
+                                                        redirect-url="/web/geek/chat?id=4c7af65659c690bd3n1z29-7EFA~&securityId=BHDfvdYLHuUfY-R1T58q5doVafKWtxzyaT72yh8wU3gEjzi5AXmmJUiauVYjYuP2acjJx1dOhruVnZnXc8phF_UpEoB08_zHQfTZxnuZoSgWS7ZlOdnxg3coOepwa9H-OA3_V6YMWX-AxGIEq7oaradPctdIcIPQ5IOtiEAj_cCoVYTBeFrM-5_PMnSnUi2PDcje-hzpXCJnSGN9cUjKRHHIp_AQpngcUGsPc4dG8qimVLEOkt2eevCZE0IJG13j-g~~&jobId=46db1bbb764acce30nN53965FldQ&lid=9ybQfSeGeZC.search.1"
+                                                        data-isfriend="false">立即沟通</button>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/job_detail/44929e192d4be44803R62Nq4FFFQ.html" data-lid="9ybQfSeGeZC.search.2" data-jid="44929e192d4be44803R62Nq4FFFQ" target="_blank" ka="hot-job-2">
+                                        <div class="info-primary">
+                                            <div class="name"><span class="salary"></span><b>ip周边开发项目管理 (MJ000812)</b><div class="info-detail"></div></div>
+                                            <div class="info-primary-bottom">
+                                                <p class="tag-list">
+                                                    <span class="tag-list-item">3-5年</span>
+                                                    
+                                                    
+                                                    <span class="tag-list-item">本科</span>
+                                                    
+                                                </p>
+                                                <span class="company-location">宁波</span>
+                                                <button class="btn btn-startchat" ka="hot-job-1-chat" href="javascript:;"
+                                                        data-url="/wapi/zpgeek/friend/add.json?securityId=vpFIxToIX0FZP-I1NJCxg2luFq_loUeR4cczcV4TpL1kzXOMPINPS5eWy5GidlPLEk09_ZgdAGkP8N6pdVJ5zrNSBI6uh6WvAcumbEDpIULXl2iWY_I39a6xM9xWfgWy5HdusbSVo2qTHsL1RZ64XPKkkwSn-Vi9sKmVe-bUbbBOST6s0p9AoVjSHpnS_aImvC_odKm62mK1uhCQ3LmWmkU9B3bNamueAlqt_FsgalrWDxDwCuh6FXTHKTWe_cRJB2k~&jobId=44929e192d4be44803R62Nq4FFFQ&lid=9ybQfSeGeZC.search.2"
+                                                        redirect-url="/web/geek/chat?id=82b1c57645f3d13e1nV_39W9FVBY&securityId=298pPiDrT1v7e-B1Fc60Xd2y_iUXD09h4Fjse8WQkMzF_Fdv8HrgaIfqVwoa3fmOBDg5SCp8f8yfEnNr5QuF9wOEO4RBssMqbOndox2AoJGRO3HHCxa009XC4ZLWtJtMaN_tUBuMqzEfnLwQCxT5lXpPaE3ndLXveF7aXCFBxPZetgNCgHT5l4EvjWf9yoAc7RK3K5QR_E9X7G2cWZ6QZnp2zY4owUk2qxrMZ0GeSlOPB0GDKQIjO05BYaqzha5nRrg~&jobId=44929e192d4be44803R62Nq4FFFQ&lid=9ybQfSeGeZC.search.2"
+                                                        data-isfriend="false">立即沟通</button>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/job_detail/5e5da35e553e03200nN73NS_EFNT.html" data-lid="9ybQfSeGeZC.search.3" data-jid="5e5da35e553e03200nN73NS_EFNT" target="_blank" ka="hot-job-3">
+                                        <div class="info-primary">
+                                            <div class="name"><span class="salary"></span><b>AI 产品与解决方案经理 (MJ002818)</b><div class="info-detail"></div></div>
+                                            <div class="info-primary-bottom">
+                                                <p class="tag-list">
+                                                    <span class="tag-list-item">5-10年</span>
+                                                    
+                                                    
+                                                    <span class="tag-list-item">本科</span>
+                                                    
+                                                </p>
+                                                <span class="company-location">杭州</span>
+                                                <button class="btn btn-startchat" ka="hot-job-1-chat" href="javascript:;"
+                                                        data-url="/wapi/zpgeek/friend/add.json?securityId=hYbhUDRBFGSni-c1wODCdM5ox-bm7ofycX3DNOsrUQoW1TJ_8ehQonPEb7XKzdTB90ivESz8Sj252isJ6z_WsyWi1aObJ1MkhXDBTFRxgRtpzVBmrYzjE7Zv_mSUgwl2dl-OMJqVjW5CREDNGJMszv7ezKy8GSORppOi5SKvsCKBDQ6ebjy9NlbTssk1V16wCQTRJiYLwLJHzqXYVpu_JnVDugTQIQUdcd81Uk6Bk_usWI2nu8ZFOhQ3i9LebTGtfw~~&jobId=5e5da35e553e03200nN73NS_EFNT&lid=9ybQfSeGeZC.search.3"
+                                                        redirect-url="/web/geek/chat?id=295a82bfeb72e32d1XN60t-9FVQ~&securityId=AtAIJ0d4gvySy-i1JVrAFefC8w5pTDK4-r2kfzzMFaQs6rDP2hC2Iu8-pcU6UXNfPLcq3-KDiSkNPLLBT9bNkaQneQPat_CIH0A4f9-0x92WBQY4owTuZOzHCNDO2uWM_0bekE9Pih4VfGemLwzQBONM3oIc0RlhC_oqmkPvA_zjtFkf0tnkl0Vf6BY2g5-F84jUrM7O23izap4TRiDGnrU7d-dIkZGBnCIaDxO02bImPjwmjMbddu081liM7B-iGg~~&jobId=5e5da35e553e03200nN73NS_EFNT&lid=9ybQfSeGeZC.search.3"
+                                                        data-isfriend="false">立即沟通</button>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </li>
+                        </ul>
+                    </div>
+                </div>
+
+            <div class="job-box">
+                <div class="inner home-inner">
+                    <div class="job-detail">
+                        <div class="company-info-box">
+                                <div class="job-sec">
+                                    <h3>公司简介</h3>
+                                    <div class="text fold-text">得力集团创建于1981年，是全球知名的文创科技型企业，多工作学习场景整体解决方案的领导者。四十余年来，得力通过持续不断的产品创新、管理升级和产业布局，奠定了行业内的领先地位，并成为在全球拥有广泛知名度的办公文具品牌。<br/>       得力集团旗下拥有得力办公、得力文具、得力工具、得力益智、得力普乐士、安格耐特、纽赛、集什等独立子品牌。其产业布局已从文具扩展至办公设备、数码打印、智能办公、云科技与智慧互联等24大门类，不仅提供硬件产品，还在系统和软件方面为用户提供服务。丰富而完整的产品集群，在全方位满足企业用户一站式整体采购需求的同时，也给更多个人消费者提供多样化与个性化的产品选择。<br/>得力集团总部位于宁波宁海，集研发、设计、生产和销售于一体，全球共有六大制造基地：宁海得力工业园、宁波江北工业园、宁波江东工业园、宁波余姚工业园、得力杭州工业园、得力越南工业园，是全球最大的办公与文具产业制造商。<br/>       得力集团以全域与精准为目标，构建了分销、B2B、电商和海外四大业务渠道。得力集团在国内建立156家分公司，10万+的零售终端，积累了强大的品牌和渠道优势。在海外，得力设立了8大区域营销总部，22家海外分公司，并在130多个国家和地区建立了营销网络，为实现&ldquo;创建一个世界级的中国民族品牌&rdquo;理想而努力。<br/>        在仓储配送与服务能力上，得力坚持&ldquo;智能、绿色、创新&rdquo;的发展理念，整合全球领先的信息系统和智能硬件，建立了业内一流的全自动立体仓，通过布局全国近100座物流中心，搭建了智慧化中央仓、区域仓、城市仓三级物流网络，全国仓储总面积超过80万平方米，其规模和作业量达到国内一流水平，能够快速响应市场对产品制造和服务的各种需求。<br/>       近年来，得力始终保持强劲的发展势头，相继成为G20杭州峰会、金砖五国峰会、中非合作论坛、一带一路等重大国际会议的合作伙伴以及联合国机构的长期供应商，并先后获得&ldquo;国家企业技术中心&rdquo;、&ldquo;国家级工业设计中心&rdquo;、&ldquo;国家高新技术企业&rdquo;、 &ldquo;中国轻工业文教用品行业十强第一名&rdquo;、&ldquo;中国民营企业500强&rdquo;等荣誉称号。<br/>        未来，得力集团将以多品牌领先、智能办公、B2B，品牌国际化四大战略为动力新引擎，以&ldquo;创造美好产品，服务全球用户&rdquo;为使命，持续为全球用户创造技术领先、品质卓越、体验友好的产品及服务，为&ldquo;成为一家值得信赖且受人尊敬的企业&rdquo;而不懈努力。</div>
+                                    <a href="javascript:;" class="more-view">展开<i class="fz fz-slidedown"></i></a>
+                                </div>
+
+                                <div class="job-sec company-photo">
+                                    <h3>公司相册</h3>
+                                    
+                                    <div class="company-photo-list">
+                                        <div class="swiper-container">
+                                            <ul class="swiper-wrapper swiper-wrapper-row">
+
+                                                        <li data-type="video" data-brandvideoid="d9bb761fc3c19c8d33x_39S6" data-poster="https://img.bosszhipin.com/beijin/upload/com/workfeel/20220905/7bf6f160950405e93e1e8bb7f4d5623152d50c67b8e722d2bf04e4a8747b72ca60f1409d864b62cd.jpg" class="swiper-slide">
+                                                            <img src="https://img.bosszhipin.com/beijin/upload/com/workfeel/20220905/7bf6f160950405e93e1e8bb7f4d5623152d50c67b8e722d2bf04e4a8747b72ca60f1409d864b62cd.jpg" alt=""/>
+                                                            <div class="company-play-icon company-video-icon"></div>
+                                                            <div class="company-img-mask"></div>
+                                                        </li>
+
+                                                        <li data-type="image" data-label="" data-poster="https://img.bosszhipin.com/beijin/upload/com/img/20220906/f1ad6e49b83d737b4b2e67665826e92eea1ca857dffa5479bf04e4a8747b72ca60f1409d864b62cd.png?x-oss-process=image/auto-orient,1/watermark,size_18,t_50,color_FFFFFF,text_QOacrOWbvueUseivpeWFrOWPuOazqOWGjOeUqOaIt-S4iuS8oA==,type_ZHJvaWRzYW5zZmFsbGJhY2s" class="swiper-slide">
+                                                            <img src="https://img.bosszhipin.com/beijin/upload/com/img/20220906/f1ad6e49b83d737b4b2e67665826e92eea1ca857dffa5479bf04e4a8747b72ca60f1409d864b62cd.png?x-oss-process=image/auto-orient,1/watermark,size_18,t_50,color_FFFFFF,text_QOacrOWbvueUseivpeWFrOWPuOazqOWGjOeUqOaIt-S4iuS8oA==,type_ZHJvaWRzYW5zZmFsbGJhY2s,image/resize,p_50" alt=""/>
+                                                            <div class="company-img-mask"></div>
+                                                        </li>
+                                                        <li data-type="image" data-label="" data-poster="https://img.bosszhipin.com/beijin/upload/com/workfeel/20220427/7bf6f160950405e95cf01ffdca656a60adab4fc1bbda65d6bf04e4a8747b72ca60f1409d864b62cd.jpg?x-oss-process=image/auto-orient,1/watermark,size_18,t_50,color_FFFFFF,text_QOacrOWbvueUseivpeWFrOWPuOazqOWGjOeUqOaIt-S4iuS8oA==,type_ZHJvaWRzYW5zZmFsbGJhY2s" class="swiper-slide">
+                                                            <img src="https://img.bosszhipin.com/beijin/upload/com/workfeel/20220427/7bf6f160950405e95cf01ffdca656a60adab4fc1bbda65d6bf04e4a8747b72ca60f1409d864b62cd.jpg?x-oss-process=image/auto-orient,1/watermark,size_18,t_50,color_FFFFFF,text_QOacrOWbvueUseivpeWFrOWPuOazqOWGjOeUqOaIt-S4iuS8oA==,type_ZHJvaWRzYW5zZmFsbGJhY2s,image/resize,p_50" alt=""/>
+                                                            <div class="company-img-mask"></div>
+                                                        </li>
+                                                        <li data-type="image" data-label="" data-poster="https://img.bosszhipin.com/beijin/upload/com/workfeel/20220905/7bf6f160950405e942be49a8652c7c3f7df75aea037ca10dbf04e4a8747b72ca60f1409d864b62cd.png?x-oss-process=image/auto-orient,1/watermark,size_18,t_50,color_FFFFFF,text_QOacrOWbvueUseivpeWFrOWPuOazqOWGjOeUqOaIt-S4iuS8oA==,type_ZHJvaWRzYW5zZmFsbGJhY2s" class="swiper-slide">
+                                                            <img src="https://img.bosszhipin.com/beijin/upload/com/workfeel/20220905/7bf6f160950405e942be49a8652c7c3f7df75aea037ca10dbf04e4a8747b72ca60f1409d864b62cd.png?x-oss-process=image/auto-orient,1/watermark,size_18,t_50,color_FFFFFF,text_QOacrOWbvueUseivpeWFrOWPuOazqOWGjOeUqOaIt-S4iuS8oA==,type_ZHJvaWRzYW5zZmFsbGJhY2s,image/resize,p_50" alt=""/>
+                                                            <div class="company-img-mask"></div>
+                                                        </li>
+                                                        <li data-type="image" data-label="" data-poster="https://img.bosszhipin.com/beijin/upload/com/workfeel/20220905/7bf6f160950405e98f4ed81a6aa62986ced37eb5b85f94ccbf04e4a8747b72ca60f1409d864b62cd.jpg?x-oss-process=image/auto-orient,1/watermark,size_18,t_50,color_FFFFFF,text_QOacrOWbvueUseivpeWFrOWPuOazqOWGjOeUqOaIt-S4iuS8oA==,type_ZHJvaWRzYW5zZmFsbGJhY2s" class="swiper-slide">
+                                                            <img src="https://img.bosszhipin.com/beijin/upload/com/workfeel/20220905/7bf6f160950405e98f4ed81a6aa62986ced37eb5b85f94ccbf04e4a8747b72ca60f1409d864b62cd.jpg?x-oss-process=image/auto-orient,1/watermark,size_18,t_50,color_FFFFFF,text_QOacrOWbvueUseivpeWFrOWPuOazqOWGjOeUqOaIt-S4iuS8oA==,type_ZHJvaWRzYW5zZmFsbGJhY2s,image/resize,p_50" alt=""/>
+                                                            <div class="company-img-mask"></div>
+                                                        </li>
+                                                        <li data-type="image" data-label="" data-poster="https://img.bosszhipin.com/beijin/upload/com/workfeel/20220905/7bf6f160950405e90703ddacd9a642f2b16ac587baf2e637bf04e4a8747b72ca60f1409d864b62cd.jpg?x-oss-process=image/auto-orient,1/watermark,size_18,t_50,color_FFFFFF,text_QOacrOWbvueUseivpeWFrOWPuOazqOWGjOeUqOaIt-S4iuS8oA==,type_ZHJvaWRzYW5zZmFsbGJhY2s" class="swiper-slide">
+                                                            <img src="https://img.bosszhipin.com/beijin/upload/com/workfeel/20220905/7bf6f160950405e90703ddacd9a642f2b16ac587baf2e637bf04e4a8747b72ca60f1409d864b62cd.jpg?x-oss-process=image/auto-orient,1/watermark,size_18,t_50,color_FFFFFF,text_QOacrOWbvueUseivpeWFrOWPuOazqOWGjOeUqOaIt-S4iuS8oA==,type_ZHJvaWRzYW5zZmFsbGJhY2s,image/resize,p_50" alt=""/>
+                                                            <div class="company-img-mask"></div>
+                                                        </li>
+                                                        <li data-type="image" data-label="" data-poster="https://img.bosszhipin.com/beijin/upload/com/img/20220906/f1ad6e49b83d737bbffc85990dd2340267a025b9ce735aedbf04e4a8747b72ca60f1409d864b62cd.png?x-oss-process=image/auto-orient,1/watermark,size_18,t_50,color_FFFFFF,text_QOacrOWbvueUseivpeWFrOWPuOazqOWGjOeUqOaIt-S4iuS8oA==,type_ZHJvaWRzYW5zZmFsbGJhY2s" class="swiper-slide">
+                                                            <img src="https://img.bosszhipin.com/beijin/upload/com/img/20220906/f1ad6e49b83d737bbffc85990dd2340267a025b9ce735aedbf04e4a8747b72ca60f1409d864b62cd.png?x-oss-process=image/auto-orient,1/watermark,size_18,t_50,color_FFFFFF,text_QOacrOWbvueUseivpeWFrOWPuOazqOWGjOeUqOaIt-S4iuS8oA==,type_ZHJvaWRzYW5zZmFsbGJhY2s,image/resize,p_50" alt=""/>
+                                                            <div class="company-img-mask"></div>
+                                                        </li>
+                                                        <li data-type="image" data-label="" data-poster="https://img.bosszhipin.com/beijin/upload/com/img/20220906/f1ad6e49b83d737bec185e242d34cc536deb6349c437f1f2bf04e4a8747b72ca60f1409d864b62cd.png?x-oss-process=image/auto-orient,1/watermark,size_18,t_50,color_FFFFFF,text_QOacrOWbvueUseivpeWFrOWPuOazqOWGjOeUqOaIt-S4iuS8oA==,type_ZHJvaWRzYW5zZmFsbGJhY2s" class="swiper-slide">
+                                                            <img src="https://img.bosszhipin.com/beijin/upload/com/img/20220906/f1ad6e49b83d737bec185e242d34cc536deb6349c437f1f2bf04e4a8747b72ca60f1409d864b62cd.png?x-oss-process=image/auto-orient,1/watermark,size_18,t_50,color_FFFFFF,text_QOacrOWbvueUseivpeWFrOWPuOazqOWGjOeUqOaIt-S4iuS8oA==,type_ZHJvaWRzYW5zZmFsbGJhY2s,image/resize,p_50" alt=""/>
+                                                            <div class="company-img-mask"></div>
+                                                        </li>
+                                                        <li data-type="image" data-label="" data-poster="https://img.bosszhipin.com/beijin/upload/com/img/20220906/f1ad6e49b83d737b72560649684345c46f02940e497df291bf04e4a8747b72ca60f1409d864b62cd.png?x-oss-process=image/auto-orient,1/watermark,size_18,t_50,color_FFFFFF,text_QOacrOWbvueUseivpeWFrOWPuOazqOWGjOeUqOaIt-S4iuS8oA==,type_ZHJvaWRzYW5zZmFsbGJhY2s" class="swiper-slide">
+                                                            <img src="https://img.bosszhipin.com/beijin/upload/com/img/20220906/f1ad6e49b83d737b72560649684345c46f02940e497df291bf04e4a8747b72ca60f1409d864b62cd.png?x-oss-process=image/auto-orient,1/watermark,size_18,t_50,color_FFFFFF,text_QOacrOWbvueUseivpeWFrOWPuOazqOWGjOeUqOaIt-S4iuS8oA==,type_ZHJvaWRzYW5zZmFsbGJhY2s,image/resize,p_50" alt=""/>
+                                                            <div class="company-img-mask"></div>
+                                                        </li>
+                                                        <li data-type="image" data-label="" data-poster="https://img.bosszhipin.com/beijin/upload/com/img/20220906/f1ad6e49b83d737b3c49ac8f73a581062268bd45cf7f7c7bbf04e4a8747b72ca60f1409d864b62cd.png?x-oss-process=image/auto-orient,1/watermark,size_18,t_50,color_FFFFFF,text_QOacrOWbvueUseivpeWFrOWPuOazqOWGjOeUqOaIt-S4iuS8oA==,type_ZHJvaWRzYW5zZmFsbGJhY2s" class="swiper-slide">
+                                                            <img src="https://img.bosszhipin.com/beijin/upload/com/img/20220906/f1ad6e49b83d737b3c49ac8f73a581062268bd45cf7f7c7bbf04e4a8747b72ca60f1409d864b62cd.png?x-oss-process=image/auto-orient,1/watermark,size_18,t_50,color_FFFFFF,text_QOacrOWbvueUseivpeWFrOWPuOazqOWGjOeUqOaIt-S4iuS8oA==,type_ZHJvaWRzYW5zZmFsbGJhY2s,image/resize,p_50" alt=""/>
+                                                            <div class="company-img-mask"></div>
+                                                        </li>
+                                                        <li data-type="image" data-label="" data-poster="https://img.bosszhipin.com/beijin/upload/com/img/20220906/f1ad6e49b83d737b344a8b00cf36e40277642c8ade007cd6bf04e4a8747b72ca60f1409d864b62cd.png?x-oss-process=image/auto-orient,1/watermark,size_18,t_50,color_FFFFFF,text_QOacrOWbvueUseivpeWFrOWPuOazqOWGjOeUqOaIt-S4iuS8oA==,type_ZHJvaWRzYW5zZmFsbGJhY2s" class="swiper-slide">
+                                                            <img src="https://img.bosszhipin.com/beijin/upload/com/img/20220906/f1ad6e49b83d737b344a8b00cf36e40277642c8ade007cd6bf04e4a8747b72ca60f1409d864b62cd.png?x-oss-process=image/auto-orient,1/watermark,size_18,t_50,color_FFFFFF,text_QOacrOWbvueUseivpeWFrOWPuOazqOWGjOeUqOaIt-S4iuS8oA==,type_ZHJvaWRzYW5zZmFsbGJhY2s,image/resize,p_50" alt=""/>
+                                                            <div class="company-img-mask"></div>
+                                                        </li>
+                                                        <li data-type="image" data-label="" data-poster="https://img.bosszhipin.com/beijin/upload/com/workfeel/20220905/7bf6f160950405e946898fc7943b0a1fe41f4ab9f0d51c2bbf04e4a8747b72ca60f1409d864b62cd.jpg?x-oss-process=image/auto-orient,1/watermark,size_18,t_50,color_FFFFFF,text_QOacrOWbvueUseivpeWFrOWPuOazqOWGjOeUqOaIt-S4iuS8oA==,type_ZHJvaWRzYW5zZmFsbGJhY2s" class="swiper-slide">
+                                                            <img src="https://img.bosszhipin.com/beijin/upload/com/workfeel/20220905/7bf6f160950405e946898fc7943b0a1fe41f4ab9f0d51c2bbf04e4a8747b72ca60f1409d864b62cd.jpg?x-oss-process=image/auto-orient,1/watermark,size_18,t_50,color_FFFFFF,text_QOacrOWbvueUseivpeWFrOWPuOazqOWGjOeUqOaIt-S4iuS8oA==,type_ZHJvaWRzYW5zZmFsbGJhY2s,image/resize,p_50" alt=""/>
+                                                            <div class="company-img-mask"></div>
+                                                        </li>
+                                                        <li data-type="image" data-label="" data-poster="https://img.bosszhipin.com/beijin/upload/com/workfeel/20220905/7bf6f160950405e9caa7c98e110a3c14f3caa003f41d5f11bf04e4a8747b72ca60f1409d864b62cd.jpg?x-oss-process=image/auto-orient,1/watermark,size_18,t_50,color_FFFFFF,text_QOacrOWbvueUseivpeWFrOWPuOazqOWGjOeUqOaIt-S4iuS8oA==,type_ZHJvaWRzYW5zZmFsbGJhY2s" class="swiper-slide">
+                                                            <img src="https://img.bosszhipin.com/beijin/upload/com/workfeel/20220905/7bf6f160950405e9caa7c98e110a3c14f3caa003f41d5f11bf04e4a8747b72ca60f1409d864b62cd.jpg?x-oss-process=image/auto-orient,1/watermark,size_18,t_50,color_FFFFFF,text_QOacrOWbvueUseivpeWFrOWPuOazqOWGjOeUqOaIt-S4iuS8oA==,type_ZHJvaWRzYW5zZmFsbGJhY2s,image/resize,p_50" alt=""/>
+                                                            <div class="company-img-mask"></div>
+                                                        </li>
+
+                                                                <li data-type="image" data-label="BOSS分享" data-poster="https://img.bosszhipin.com/beijin/upload/com/workfeel/20200612/18f1c8d4d6cf278941e551e64de1be579707ad1c151983df01cf6092242c85aa.jpg" class="swiper-slide">
+                                                                    <img src="https://img.bosszhipin.com/beijin/upload/com/workfeel/20200612/18f1c8d4d6cf278941e551e64de1be579707ad1c151983df01cf6092242c85aa.jpg?x-oss-process=image/resize,p_50" alt=""/>
+                                                                    <div class="company-img-mask"></div>
+                                                                </li>
+                                            </ul>
+                                        </div>
+                                        <div class="swiper-btn swiper-prev-btn"></div>
+                                        <div class="swiper-btn swiper-next-btn"></div>
+                                    </div>
+                                </div>
+
+                                <div class="job-sec company-culture">
+                                    <h3>企业文化</h3>
+                                    <div class="text fold-text">使命：创造美好产品 服务全球用户<br/>愿景：成为一家值得信赖且受人尊敬的企业<br/>价值观：爱社会   爱企业   爱产品   爱客户   爱同事   爱家人<br/>文化基因：务实   稳健   专注   创新<br/>企业精神：责任   荣誉   勇气   自律</div>
+                                    <a href="javascript:;" class="more-view">展开<i class="fz fz-slidedown"></i></a>
+                                </div>
+
+
+                                <div class="job-sec company-honor">
+                                    <h3>获得荣誉</h3>
+                                    <div class="text fold-text">&ldquo;国家企业技术中心&rdquo;、&ldquo;国家级工业设计中心&rdquo;、&ldquo;国家高新技术企业&rdquo;、&nbsp;&ldquo;中国轻工业文教用品行业十强第一名&rdquo;、&ldquo;中国民营企业500强&rdquo;</div>
+                                    <a href="javascript:;" class="more-view">展开<i class="fz fz-slidedown"></i></a>
+                                </div>
+
+                                <div class="job-sec company-talents">
+                                    <h3>人才发展</h3>
+                                        <ul class="company-talents-list"><li>考核晋升</li><li>定期晋升</li><li>完善的晋升机制</li><li>定期普调</li><li>定期绩效调薪</li><li>项目奖金</li><li>老员工带新</li><li>导师一对一</li><li>岗前带薪培训</li><li>内部定期培训</li><li>专业技能培训</li><li>大牛带队</li><li>校招培养</li></ul>
+                                        <div class="text fold-text talent-train-text">专业序列及管理序列双通道发展</div>
+                                        <a href="javascript:;" class="more-view">展开<i class="fz fz-slidedown"></i></a>
+                                </div>
+
+                                <div class="job-sec company-products-new">
+                                    <h3>产品介绍</h3>
+                                    <ul>
+                                            <li>
+                                                <div class="figure">
+                                                    <img src="https://img.bosszhipin.com/beijin/upload/com/app/20200612/a57ac9088b87cbd979cd8aeec2dce21d9707ad1c151983df01cf6092242c85aa.jpg?x-oss-process=image/resize,w_100,limit_0" alt=""/>
+                                                </div>
+                                                <div class="text">
+                                                    <div class="name">
+                                                        <a href="javascript:;"  ka="production-1" rel="nofollow">
+                                                            得力集团官网
+                                                        </a>
+                                                    </div>
+                                                    <p class="company-product-slogan">网站</p>
+                                                </div>
+                                                    <div class="company-product-desc">
+                                                        <div class="company-product-intro">
+                                                            得力集团旗下拥有得力办公、得力文具、得力工具、得力益智、得力普乐士、安格耐特、纽赛、集什等独立子品牌。其产业布局已从文具扩展至办公设备、数码打印、智能办公、云科技与智慧互联等19大门类，不仅提供硬件产品，还在系统和软件方面为用户提供服务。丰富而完整的产品集群，在全方位满足企业用户一站式整体采购需求的同时，也给更多个人消费者提供多样化与个性化的产品选择。
+                                                            <a href="javascript:;" class="more-view">展开</a>
+                                                        </div>
+                                                    </div>
+                                            </li>
+                                    </ul>
+                                </div>
+
+                                <div class="job-sec company-business">
+                                    <h3>工商信息</h3>
+                                    <div class="business-detail">
+                                        <label ka="company_full_info"><span>查看更多信息</span><i class="fz fz-slidedown"></i></label>
+                                        <ul>
+                                            <li class="business-detail-name"><span class="t">企业名称：</span>得力集团有限公司</li>
+                                            <li class="business-detail-user"><span class="t">法定代表人：</span>娄甫安</li>
+                                            <li class="business-detail-time"><span class="t">成立时间：</span>1992-12-22</li>
+                                            <li class="business-detail-type"><span class="t">企业类型：</span>有限责任公司（自然人投资或控股）</li>
+                                            <li class="business-detail-status"><span class="t">经营状态：</span>存续</li>
+                                            <li class="business-detail-money"><span class="t">注册资本：</span>150000万人民币</li>
+                                            <li class="business-detail-location"><span class="t">注册地址：</span>浙江省宁波市宁海县得力工业园</li>
+                                            <li class="business-detail-business-time w-210px"><span class="t">营业期限：</span>1992-12-22至9999-12-31</li>
+                                            <li class="business-detail-belone-location w-150px"><span class="t">所属地区：</span>浙江省</li>
+                                            <li class="business-detail-id"><span class="t">统一社会信用代码：</span>9133020025438442XD</li>
+                                            <li class="business-detail-check-time w-210px"><span class="t">核准日期：</span>2026-06-16</li>
+                                            <li class="business-detail-old-name w-420px"><span class="t">曾用名：</span>得力集什有限公司</li>
+                                            <li class="business-detail-orang col-auto"><span class="t">登记机关：</span>宁波市市场监督管理局</li>
+                                            <li class="col-auto"><span class="t">所属行业：</span>-</li>
+                                            <li class="col-auto"><span class="t">经营范围：</span>一般项目：文化、办公用设备制造；文具制造；计算机软硬件及外围设备制造；计算器设备制造；教学用模型及教具制造；复印和胶印设备制造；模具制造；体育用品及器材制造；工艺美术品及礼仪用品制造（象牙及其制品除外）；玩具制造；纸制品制造；金属工具制造；安全、消防用金属制品制造；五金产品制造；家具制造；门窗制造加工；非金属矿物制品制造；橡胶制品制造；塑料制品制造；通用设备制造（不含特种设备制造）；专用设备制造（不含许可类专业设备制造）；家用电器制造；机械电气设备制造；通信设备制造；仪器仪表制造；日用口罩（非医用）生产；产业用纺织制成品制造；劳动保护用品生产；特种劳动防护用品生产；风动和电动工具制造；服装制造；皮革制品制造；家用纺织制成品制造；终端计量设备制造；办公设备耗材制造；日用杂品制造；电池制造；珠宝首饰批发；日用百货销售；厨具卫具及日用杂品批发；机械设备销售；电工器材销售；电子产品销售；第一类医疗器械销售；第二类医疗器械销售；食品互联网销售（仅销售预包装食品）；交通及公共管理用标牌销售；建筑材料销售；建筑装饰材料销售；消防器材销售；食用农产品零售；农副产品销售；电池销售；畜牧渔业饲料销售；宠物食品及用品批发；宠物食品及用品零售；化妆品批发；卫生用品和一次性使用医疗用品销售；母婴用品销售；石油制品销售（不含危险化学品）；化工产品销售（不含许可类化工产品）；润滑油销售；潜水救捞装备销售；专用化学产品销售（不含危险化学品）；单用途商业预付卡代理销售；汽车零配件批发；汽车装饰用品销售；助动自行车、代步车及零配件销售；电气信号设备装置销售；数字视频监控系统销售；消毒剂销售（不含危险化学品）；日用口罩（非医用）销售；电子测量仪器销售；安防设备销售；软件销售；针纺织品及原料销售；金银制品销售；充电桩销售；食用农产品批发；信息系统集成服务；机械设备租赁；非居住房地产租赁；技术服务、技术开发、技术咨询、技术交流、技术转让、技术推广；企业会员积分管理服务；票务代理服务；销售代理；家用电器安装服务；计算机及办公设备维修；平面设计；汽车销售；乐器批发；树木种植经营；气体、液体分离及纯净设备制造；气体、液体分离及纯净设备销售；食品添加剂销售；肥料销售；货物进出口；技术进出口（除依法须经批准的项目外，凭营业执照依法自主开展经营活动）。许可项目：出版物批发；出版物零售；包装装潢印刷品印刷；道路货物运输（不含危险货物）；食品销售；消毒剂生产（不含危险化学品）；第一类增值电信业务；第二类增值电信业务；互联网信息服务；药品零售；药品互联网信息服务；第三类医疗器械经营；出版物互联网销售；危险化学品经营；农药批发；农药零售（依法须经批准的项目，经相关部门批准后方可开展经营活动，具体经营项目以审批结果为准）。</li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <div class="job-sec">
+                                    <h3>公司地址</h3>
+                                    <div class="job-location">
+                                            <div class="location-item show-map">
+                                                <div class="location-address"><a href="javascript:;" class="more-view" ka="job-poi-1"><i class="fz fz-slidedown"></i></a>宁波宁海县得力集团徐霞客大道301号</div>
+                                                <div class="map-container js-open-detail"  data-num="0" data-addressid="855da609e9abf46703Rz3d-8FlBWyw~~" data-lat="121.394225,29.284225" data-id="map-container-1" data-content="宁波宁海县得力集团徐霞客大道301号"
+                                                      data-gray="1" >
+                                                        <img src="https://img.bosszhipin.com/beijin/amap/staticMap/6836b133b450b4bb111e1f748ae600d8" alt="公司地址">
+                                                        <p>点击查看地图</p>
+                                                </div>
+                                            </div>
+                                            <div class="location-item ">
+                                                <div class="location-address"><a href="javascript:;" class="more-view" ka="job-poi-2"><i class="fz fz-slidedown"></i></a>杭州上城区得力中心A幢</div>
+                                                <div class="map-container js-open-detail"  data-num="1" data-addressid="4803b247cef7a43e03Rz3d-8FlBXwg~~" data-lat="120.2598629149183,30.3034744896835" data-id="map-container-2" data-content="杭州上城区得力中心A幢"
+                                                      data-gray="1" >
+                                                        <img src="https://img.bosszhipin.com/beijin/upload/amap_proxy/20250722/48ba41acc9cef1bf484c9094fe93fd379ff560233080acb46bb61e3b7bce0931da574d19d1d82c88.png.webp" alt="公司地址">
+                                                        <p>点击查看地图</p>
+                                                </div>
+                                            </div>
+                                            <div class="location-item ">
+                                                <div class="location-address"><a href="javascript:;" class="more-view" ka="job-poi-3"><i class="fz fz-slidedown"></i></a>深圳福田区车公庙站C口</div>
+                                                <div class="map-container js-open-detail"  data-num="2" data-addressid="b25b15d49d727f6503Rz3d-8FlBXww~~" data-lat="114.02718867852668,22.53594700729065" data-id="map-container-3" data-content="深圳福田区车公庙站C口"
+                                                      data-gray="1" >
+                                                        <img src="https://img.bosszhipin.com/beijin/upload/amap_proxy/20250718/48ba41acc9cef1bf8c5466fd08a6de6c8f3d8255fe46374b6bb61e3b7bce0931da574d19d1d82c88.png.webp" alt="公司地址">
+                                                        <p>点击查看地图</p>
+                                                </div>
+                                            </div>
+                                    </div>
+                                </div>
+                        </div>
+
+                            <div class="company-job">
+                                <h3>在招职位<a href="/gongsi/job/2b641237f5d49a280X162Ny0.html" class="more fr" ka="all-jobs-hot">查看全部164个职位</a></h3>
+                                <div class="job-list">
+                                    <ul>
+                                            <li>
+                                                <div data-lid="9ybQfSeGeZC.search.4" data-jid="5fe1d83b043961c40nN73NW4ElZW" ka="comp_desc_joblist_1">
+                                                    <div class="job-primary">
+                                                        <div class="info-primary">
+                                                            <h3 class="name">
+                                                                <div class="title-box">
+                                                                    <a href="/job_detail/5fe1d83b043961c40nN73NW4ElZW.html" target="_blank" class="job-title" title="FDE 工程师（AI 应用 / 全栈） (MJ002817)" ka="comp_desc_joblist_1" data-lid="9ybQfSeGeZC.search.4">FDE 工程师（AI 应用 / 全栈） (MJ002817)</a>
+                                                                    <span class="job-area">[杭州]</span>
+                                                                    <span class="job-pub-time"></span>
+                                                                </div>
+                                                                <div class="info-detail"></div>
+                                                            </h3>
+                                                            <p>
+                                                                <span class="salary"></span>
+                                                                <span class="tag-list">
+                                                                    <span class="tag-list-item">5-10年</span>
+                                                                    
+                                                                    
+                                                                    <span class="tag-list-item">本科</span>
+                                                                </span>
+                                                            </p>
+                                                        </div>
+                                                        <div class="info-publis">
+                                                            <div class="info-publis-avatar">
+                                                                <img src="https://img.bosszhipin.com/beijin/upload/avatar/20250919/607f1f3d68754fd0f8e555703a68a3b7f882d52d132804f9bf04e4a8747b72ca60f1409d864b62c_b.jpg?x-oss-process=image/resize,w_96,limit_0">
+                                                            </div>
+                                                            <div class="info-publis-info">
+                                                                <span class="name">徐先生</span>
+                                                                <span class="boss-title">招聘经理</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="startchat-box">
+                                                    <div class="info-publis-avatar">
+                                                        <img src="https://img.bosszhipin.com/beijin/upload/avatar/20250919/607f1f3d68754fd0f8e555703a68a3b7f882d52d132804f9bf04e4a8747b72ca60f1409d864b62c_b.jpg?x-oss-process=image/resize,w_96,limit_0">
+                                                    </div>
+                                                    <a ka="job-1-chat" href="javascript:;"
+                                                       data-url="/wapi/zpgeek/friend/add.json?securityId=T4PfJMrmS32Q9-A1GfrKgx0Xj-1JvOYiIOx6xZlsrWjrBc09yeMo9Y826mey-2a0KNZ2nMKyzipD36GwmPkh9_juB2xkzlYaDFAMrD_z26nptCNzcUh43Fb4RDBmZzF3iD9aFZxBSTkm4GgO5n-HMDX-EX4CVJ1YT4Y9BH9Ju_xTG9iKTf3fcoR-nBV6l0_ceRKSzPrsNJ9sESs2D-NqviJryWzsIuAlVa_sWsyqfyMnLZIZxylj93AED0mmYyCybA~~&jobId=5fe1d83b043961c40nN73NW4ElZW&lid=9ybQfSeGeZC.search.4"
+                                                       redirect-url="/web/geek/chat?id=295a82bfeb72e32d1XN60t-9FVQ~&securityId=TmCUDnG6qcUr7-X1lsFxY9wEIUezv-oPP1dcLeRcJJiAT-EAF-qkmsJz9WrzJ84lO1QvNBXAF5CZXbwPK8u7bs8hPmndEx7W-Pvwq3C-j0MOraZELKL0qlsvQgJ6geA8FHlWQBxP9IelEFVqmVVbOSG2mXfYGgx2x0Y4YKA8gGRA1OdkuPGI-x4CeBy07zDncF3VDp-zh-EpqIJYuxYsZs7F5Mo7_aRICGoieXYLnWwaH0jywWwL26RQFjtRhFrwVg~~&jobId=5fe1d83b043961c40nN73NW4ElZW&lid=9ybQfSeGeZC.search.4" class="btn btn-startchat"
+                                                       data-isfriend="false">立即沟通</a>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div data-lid="9ybQfSeGeZC.search.5" data-jid="8de29c42cab7f5a30nN73Nu9ElBS" ka="comp_desc_joblist_2">
+                                                    <div class="job-primary">
+                                                        <div class="info-primary">
+                                                            <h3 class="name">
+                                                                <div class="title-box">
+                                                                    <a href="/job_detail/8de29c42cab7f5a30nN73Nu9ElBS.html" target="_blank" class="job-title" title="AI 产品与解决方案负责人 (MJ002816)" ka="comp_desc_joblist_2" data-lid="9ybQfSeGeZC.search.5">AI 产品与解决方案负责人 (MJ002816)</a>
+                                                                    <span class="job-area">[杭州]</span>
+                                                                    <span class="job-pub-time"></span>
+                                                                </div>
+                                                                <div class="info-detail"></div>
+                                                            </h3>
+                                                            <p>
+                                                                <span class="salary"></span>
+                                                                <span class="tag-list">
+                                                                    <span class="tag-list-item">5-10年</span>
+                                                                    
+                                                                    
+                                                                    <span class="tag-list-item">本科</span>
+                                                                </span>
+                                                            </p>
+                                                        </div>
+                                                        <div class="info-publis">
+                                                            <div class="info-publis-avatar">
+                                                                <img src="https://img.bosszhipin.com/beijin/upload/avatar/20250919/607f1f3d68754fd0f8e555703a68a3b7f882d52d132804f9bf04e4a8747b72ca60f1409d864b62c_b.jpg?x-oss-process=image/resize,w_96,limit_0">
+                                                            </div>
+                                                            <div class="info-publis-info">
+                                                                <span class="name">徐先生</span>
+                                                                <span class="boss-title">招聘经理</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="startchat-box">
+                                                    <div class="info-publis-avatar">
+                                                        <img src="https://img.bosszhipin.com/beijin/upload/avatar/20250919/607f1f3d68754fd0f8e555703a68a3b7f882d52d132804f9bf04e4a8747b72ca60f1409d864b62c_b.jpg?x-oss-process=image/resize,w_96,limit_0">
+                                                    </div>
+                                                    <a ka="job-2-chat" href="javascript:;"
+                                                       data-url="/wapi/zpgeek/friend/add.json?securityId=B4Ihz4LKFnzAe-31oR_OHGZ5u6NPRgRTnzGu7TsQw-HGltwmXHKlWL0L8jKSRHl3is1ZHorzjy8VZcwac4W8zkQlGVJl_hFmZyOjXywvjeSVxoEFgllQ-E2mvSCNtZEBTnuNtPQWecBst2j_JUUxOftC77zNbi1dTSIGluEqplcyS5Dn4o8OHS6SwI_1P3j5ERgem4Dbv-x9bo-SG-FnyWRBh0OXE6p4bZTOxPB9xzr7jGuxR1px92Tr2sxsm94KAA~~&jobId=8de29c42cab7f5a30nN73Nu9ElBS&lid=9ybQfSeGeZC.search.5"
+                                                       redirect-url="/web/geek/chat?id=295a82bfeb72e32d1XN60t-9FVQ~&securityId=HB0XMXQ0FTfj8-p1-S2UzqeQuD8CPUm-6Bk9rjZ107W9re4fK4pjZsNRtpODYfBIgnQwScb445UylQTJ9FD_qR1nBkAcfg9UrD2wC3zgX7fuSL9GN78FLvLpfGSqNJISTvFyVr8K9vKLsgRH24ERCelAyMs1WPNgNahKJrVXqVQJlHw5cPn396YPSeVJ_4VLuewqVzupsN8VitiL4Tk44UCsUiAXymJ-0XRAm_D0aYDhm97iamfbJ8A7SnnDpMl-mA~~&jobId=8de29c42cab7f5a30nN73Nu9ElBS&lid=9ybQfSeGeZC.search.5" class="btn btn-startchat"
+                                                       data-isfriend="false">立即沟通</a>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div data-lid="9ybQfSeGeZC.search.6" data-jid="8984da9e3e3447130nN73Nu6GVRR" ka="comp_desc_joblist_3">
+                                                    <div class="job-primary">
+                                                        <div class="info-primary">
+                                                            <h3 class="name">
+                                                                <div class="title-box">
+                                                                    <a href="/job_detail/8984da9e3e3447130nN73Nu6GVRR.html" target="_blank" class="job-title" title="FDE 技术负责人 (MJ002820)" ka="comp_desc_joblist_3" data-lid="9ybQfSeGeZC.search.6">FDE 技术负责人 (MJ002820)</a>
+                                                                    <span class="job-area">[杭州]</span>
+                                                                    <span class="job-pub-time"></span>
+                                                                </div>
+                                                                <div class="info-detail"></div>
+                                                            </h3>
+                                                            <p>
+                                                                <span class="salary"></span>
+                                                                <span class="tag-list">
+                                                                    <span class="tag-list-item">5-10年</span>
+                                                                    
+                                                                    
+                                                                    <span class="tag-list-item">本科</span>
+                                                                </span>
+                                                            </p>
+                                                        </div>
+                                                        <div class="info-publis">
+                                                            <div class="info-publis-avatar">
+                                                                <img src="https://img.bosszhipin.com/beijin/upload/avatar/20250919/607f1f3d68754fd0f8e555703a68a3b7f882d52d132804f9bf04e4a8747b72ca60f1409d864b62c_b.jpg?x-oss-process=image/resize,w_96,limit_0">
+                                                            </div>
+                                                            <div class="info-publis-info">
+                                                                <span class="name">徐先生</span>
+                                                                <span class="boss-title">招聘经理</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="startchat-box">
+                                                    <div class="info-publis-avatar">
+                                                        <img src="https://img.bosszhipin.com/beijin/upload/avatar/20250919/607f1f3d68754fd0f8e555703a68a3b7f882d52d132804f9bf04e4a8747b72ca60f1409d864b62c_b.jpg?x-oss-process=image/resize,w_96,limit_0">
+                                                    </div>
+                                                    <a ka="job-3-chat" href="javascript:;"
+                                                       data-url="/wapi/zpgeek/friend/add.json?securityId=qQOEKBpabYbKo-g191ziFCEo7rUzMO9OuxYZlOYQv0wW5lVwsO8BL2XgnEMzhBNr_yx5R9gHDMfuxQf6ebA7_KX3PZqH3nUsHtAPKH8M-HgydDcFcivFD9AbnQ8k_VPEfYY_71qxZX772LBJJLzcDPPrEyZ7ImxbNbbtoThMN6ZwIuZ5aXVKSsRGwKQu_mpj1gzuQKOvjIqDiBxQFS1D8eYQd49IQxUuGH7jdIkRGsaw6gKgGFNBUUlLeS5JhQZngw~~&jobId=8984da9e3e3447130nN73Nu6GVRR&lid=9ybQfSeGeZC.search.6"
+                                                       redirect-url="/web/geek/chat?id=295a82bfeb72e32d1XN60t-9FVQ~&securityId=CtIwAiJwbupeG-71yy6GPRe_tNO1uAzrwhi-XPnlxa2Utq73g4LYuyCrKP_HDegonJlBFuc17pNCgu3bcbuMV9n6QY-2fHHSef4m3IllPlqoSjix5JNu8QlqMUFqk_vXL8nbn4n4Wlb0yUfCwr2NImGQ9yN7U-QrGIhbDFAye3XVj_64PYNLLcZSi4exHh6bCxaca62FF637HfAu-iiptklD5845iskA3vw97fqzolHbD4D-OxXg7CvMztMnYIWudg~~&jobId=8984da9e3e3447130nN73Nu6GVRR&lid=9ybQfSeGeZC.search.6" class="btn btn-startchat"
+                                                       data-isfriend="false">立即沟通</a>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div data-lid="9ybQfSeGeZC.search.7" data-jid="4ca73a11a5a8cddb1HB92Nu5E1dV" ka="comp_desc_joblist_4">
+                                                    <div class="job-primary">
+                                                        <div class="info-primary">
+                                                            <h3 class="name">
+                                                                <div class="title-box">
+                                                                    <a href="/job_detail/4ca73a11a5a8cddb1HB92Nu5E1dV.html" target="_blank" class="job-title" title="销售管培生" ka="comp_desc_joblist_4" data-lid="9ybQfSeGeZC.search.7">销售管培生</a>
+                                                                    <span class="job-area">[南京]</span>
+                                                                    <span class="job-pub-time"></span>
+                                                                </div>
+                                                                <div class="info-detail"></div>
+                                                            </h3>
+                                                            <p>
+                                                                <span class="salary"></span>
+                                                                <span class="tag-list">
+                                                                    <span class="tag-list-item">经验不限</span>
+                                                                    
+                                                                    
+                                                                    <span class="tag-list-item">本科</span>
+                                                                </span>
+                                                            </p>
+                                                        </div>
+                                                        <div class="info-publis">
+                                                            <div class="info-publis-avatar">
+                                                                <img src="https://img.bosszhipin.com/beijin/upload/avatar/20210217/c3e5edaab2c68287831ae4e7c21e4130cf4fe88716fcaadde3159519073_b.jpg?x-oss-process=image/resize,w_96,limit_0">
+                                                            </div>
+                                                            <div class="info-publis-info">
+                                                                <span class="name">秦女士</span>
+                                                                <span class="boss-title">HR</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="startchat-box">
+                                                    <div class="info-publis-avatar">
+                                                        <img src="https://img.bosszhipin.com/beijin/upload/avatar/20210217/c3e5edaab2c68287831ae4e7c21e4130cf4fe88716fcaadde3159519073_b.jpg?x-oss-process=image/resize,w_96,limit_0">
+                                                    </div>
+                                                    <a ka="job-4-chat" href="javascript:;"
+                                                       data-url="/wapi/zpgeek/friend/add.json?securityId=5lOLmjSzZzb58-Z1JY0uYyaAa6sBeM5HIXpLJSeXnOso7NLP_edpJ7SucivDgqdZgT7FPC3ZNLcFaZJMyDUckPFcM1tTuoj_07yXg4CXDGDPZ-IavCx3foiT9IXqwjInfanF4sVwUFSdj6evsV8TxZgTUZK7f5tmtFQmZ1hItgsK1rajs-t3zqkzog44Q55BMa3-ZXb771FNyvKHvb3e7zQGdMHyGmLuxyPiDyuc_y1ajQVO9qrZKuXlautYPcyr8w~~&jobId=4ca73a11a5a8cddb1HB92Nu5E1dV&lid=9ybQfSeGeZC.search.7"
+                                                       redirect-url="/web/geek/chat?id=4c7af65659c690bd3n1z29-7EFA~&securityId=56PTIBkYnODw6-b1NUK9Vw6s68xH0SXsOL3ukPEd3kH-FViSO_mNyXiPifa0Dz81n5A_cUt9OiQW_F9ZtDOiYuWG4oKzZrll83hE7XLaQ_NwSEAnNSuVSZ93-XaPAMSthNtGL-AKVKcTZeHEd3jJuZplv5u3OOY6RUs_8qcVv06UwkKLM0uVhCdTQtTuexUoXD9N5C2m-AGFL2CqFRtgL22FIwtf65lYywrvDom3ESHdawDXXdL85NWoMUHYEprPxg~~&jobId=4ca73a11a5a8cddb1HB92Nu5E1dV&lid=9ybQfSeGeZC.search.7" class="btn btn-startchat"
+                                                       data-isfriend="false">立即沟通</a>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div data-lid="9ybQfSeGeZC.search.8" data-jid="bcd757e78795f5090nN829m0FlBU" ka="comp_desc_joblist_5">
+                                                    <div class="job-primary">
+                                                        <div class="info-primary">
+                                                            <h3 class="name">
+                                                                <div class="title-box">
+                                                                    <a href="/job_detail/bcd757e78795f5090nN829m0FlBU.html" target="_blank" class="job-title" title="结构工程师" ka="comp_desc_joblist_5" data-lid="9ybQfSeGeZC.search.8">结构工程师</a>
+                                                                    <span class="job-area">[宁波]</span>
+                                                                    <span class="job-pub-time"></span>
+                                                                </div>
+                                                                <div class="info-detail"></div>
+                                                            </h3>
+                                                            <p>
+                                                                <span class="salary"></span>
+                                                                <span class="tag-list">
+                                                                    <span class="tag-list-item">3-5年</span>
+                                                                    
+                                                                    
+                                                                    <span class="tag-list-item">本科</span>
+                                                                </span>
+                                                            </p>
+                                                        </div>
+                                                        <div class="info-publis">
+                                                            <div class="info-publis-avatar">
+                                                                <img src="https://img.bosszhipin.com/beijin/boss/avatar/hSg_mbK7.jpg?x-oss-process=image/resize,w_96,limit_0">
+                                                            </div>
+                                                            <div class="info-publis-info">
+                                                                <span class="name">丁先生</span>
+                                                                <span class="boss-title">组织人才专员</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="startchat-box">
+                                                    <div class="info-publis-avatar">
+                                                        <img src="https://img.bosszhipin.com/beijin/boss/avatar/hSg_mbK7.jpg?x-oss-process=image/resize,w_96,limit_0">
+                                                    </div>
+                                                    <a ka="job-5-chat" href="javascript:;"
+                                                       data-url="/wapi/zpgeek/friend/add.json?securityId=RbGRXV_DTLpAm-l1MFiy_bSeqcRnzom50dxp_2bCBLHffBvs-RdHA8F92uiYU9Rp0jSUcj7UjfIjGPxXREE5gJ8VzEjJcF9FNoDEFcZW8I1gvdiwk96ea_2ZnjVyQshu4GZ3NG6WrlOlvvz0zMCqwmLceRBibRdtV0aM9C-o7X1ja5NUBZCCQ85XbKthCVlIokA5NoGypoaBXJTokUIa1FpxoVAYZ6GFsXXL7-rWVAPLGefkFJ5-wMpFyTxk12EG-2I~&jobId=bcd757e78795f5090nN829m0FlBU&lid=9ybQfSeGeZC.search.8"
+                                                       redirect-url="/web/geek/chat?id=9378984935172aa50HN62NW1GFtY&securityId=2ek6WODKfzvQU-_1SPcUIlNNctdzXxbUt-k7UGWjt8Lgzu_8qjviLNI9LAqbMRnS5JblEr6ioyOMLIYH9outGggNq1_rkvc8rciMUTRYUwiasGSyGVcW4LsS-uY4gEE5-atf2maumGb6phxoLucEcSOgNo6hn3Z1iwzACNIUUSj2NzNqMUs5NdUjSP-qxhH2qkofYIxvXOEtb6BVfN7OgMqCG1ezJmcDJau1SHM0ue6_GcSFDtqeFD2ydrsnPn-NG6Q~&jobId=bcd757e78795f5090nN829m0FlBU&lid=9ybQfSeGeZC.search.8" class="btn btn-startchat"
+                                                       data-isfriend="false">立即沟通</a>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div data-lid="9ybQfSeGeZC.search.9" data-jid="e648e3680c87aba30nJ_3tu9GVFT" ka="comp_desc_joblist_6">
+                                                    <div class="job-primary">
+                                                        <div class="info-primary">
+                                                            <h3 class="name">
+                                                                <div class="title-box">
+                                                                    <a href="/job_detail/e648e3680c87aba30nJ_3tu9GVFT.html" target="_blank" class="job-title" title="物流设备维修岗" ka="comp_desc_joblist_6" data-lid="9ybQfSeGeZC.search.9">物流设备维修岗</a>
+                                                                    <span class="job-area">[宁波]</span>
+                                                                    <span class="job-pub-time"></span>
+                                                                </div>
+                                                                <div class="info-detail"></div>
+                                                            </h3>
+                                                            <p>
+                                                                <span class="salary"></span>
+                                                                <span class="tag-list">
+                                                                    <span class="tag-list-item">1-3年</span>
+                                                                    
+                                                                    
+                                                                    <span class="tag-list-item">本科</span>
+                                                                </span>
+                                                            </p>
+                                                        </div>
+                                                        <div class="info-publis">
+                                                            <div class="info-publis-avatar">
+                                                                <img src="https://img.bosszhipin.com/beijin/upload/avatar/20250808/607f1f3d68754fd0ad0f528ac9fc1f722169bd39f2958a968d174d63bcb57d67c145605b23eacc2_b.jpg?x-oss-process=image/resize,w_96,limit_0">
+                                                            </div>
+                                                            <div class="info-publis-info">
+                                                                <span class="name">裴先生</span>
+                                                                <span class="boss-title">人资专员</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="startchat-box">
+                                                    <div class="info-publis-avatar">
+                                                        <img src="https://img.bosszhipin.com/beijin/upload/avatar/20250808/607f1f3d68754fd0ad0f528ac9fc1f722169bd39f2958a968d174d63bcb57d67c145605b23eacc2_b.jpg?x-oss-process=image/resize,w_96,limit_0">
+                                                    </div>
+                                                    <a ka="job-6-chat" href="javascript:;"
+                                                       data-url="/wapi/zpgeek/friend/add.json?securityId=DUVoVvys83UW7-l1tFERQ4L4mnlkNPQkxo0PLWsu94RRuZsQNeJCYDJxSsDtvnNenQ5mqHx6gMP2Gc70yQKlKMtO0Gp7-mqxIxbojcbz7TdDOPaLvdkI8_aImFhW7TR-lXeHBMAjEHg_rE5dZYGd6XzyXZOygR4N3kPgV3ddcbbSGxlRLiA-_Pbt8RZKMAVVD2yQvh660GSRTrZncvBFGBmYKLnFbG30yJXLvQEVYsjenNmX-ZVlpFEo16AIHTVU1zo~&jobId=e648e3680c87aba30nJ_3tu9GVFT&lid=9ybQfSeGeZC.search.9"
+                                                       redirect-url="/web/geek/chat?id=f720684b5c83e1710X1y2dy8F1ZY&securityId=Ew0x9xIHEpT42-31SfssEJmlNYORNVNlPLpkQ2HSpQWliCyWpKxeLPTov8xYWbOK1NXsme9fhEltLll_Id7WgVZcc6RFBQAvw4uh9O2EsmvszGufF8JOxoS4O2CVDBm_Eyg3kiw5ZB00BqEN-lHsZwOyMPi_FSss1O8eie0gAuqjC_V0Oz7Epd1e85yDIvb4-6UX2pGzf2NPsUe8w46eCAS2kiw2k-mjnYjz3JqKVaDPWiehcn8PmVNHfuOdKUK5jQY~&jobId=e648e3680c87aba30nJ_3tu9GVFT&lid=9ybQfSeGeZC.search.9" class="btn btn-startchat"
+                                                       data-isfriend="false">立即沟通</a>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div data-lid="9ybQfSeGeZC.search.10" data-jid="27985edeebf70c1f1HZy0tq5EVtV" ka="comp_desc_joblist_7">
+                                                    <div class="job-primary">
+                                                        <div class="info-primary">
+                                                            <h3 class="name">
+                                                                <div class="title-box">
+                                                                    <a href="/job_detail/27985edeebf70c1f1HZy0tq5EVtV.html" target="_blank" class="job-title" title="电商带货主播" ka="comp_desc_joblist_7" data-lid="9ybQfSeGeZC.search.10">电商带货主播</a>
+                                                                    <span class="job-area">[宁波]</span>
+                                                                    <span class="job-pub-time"></span>
+                                                                </div>
+                                                                <div class="info-detail"></div>
+                                                            </h3>
+                                                            <p>
+                                                                <span class="salary"></span>
+                                                                <span class="tag-list">
+                                                                    <span class="tag-list-item">1-3年</span>
+                                                                    
+                                                                    
+                                                                    <span class="tag-list-item">大专</span>
+                                                                </span>
+                                                            </p>
+                                                        </div>
+                                                        <div class="info-publis">
+                                                            <div class="info-publis-avatar">
+                                                                <img src="https://img.bosszhipin.com/beijin/upload/avatar/20250401/607f1f3d68754fd01c1a9bf15639134fbed8c16153788bd9caedad36a2bdfa63343ada1466b48c0_b.jpg?x-oss-process=image/resize,w_96,limit_0">
+                                                            </div>
+                                                            <div class="info-publis-info">
+                                                                <span class="name">杨女士</span>
+                                                                <span class="boss-title">人资经理</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="startchat-box">
+                                                    <div class="info-publis-avatar">
+                                                        <img src="https://img.bosszhipin.com/beijin/upload/avatar/20250401/607f1f3d68754fd01c1a9bf15639134fbed8c16153788bd9caedad36a2bdfa63343ada1466b48c0_b.jpg?x-oss-process=image/resize,w_96,limit_0">
+                                                    </div>
+                                                    <a ka="job-7-chat" href="javascript:;"
+                                                       data-url="/wapi/zpgeek/friend/add.json?securityId=FDm9-g5J-EZZw-K1UVmkgktGbfVVzoTJZ8zP29hGo4MyVCC58OtGqL0i65B7K9GSeXTgrKNtCmb2F-LmHsGDoUZ6_AWtdXkX4OFn2CSsfCKrQhp59ZyPOVDn6tWheL4rIWZ01i736VitngWJMwd4wH3V23FJAuGR_THShQzODCyWjYNAf1BuqOEyI6Qr3LGodlFvA2JXXlwho0rvkg6ucXITV4WC5EpIfY0IB17Ga0imcXRAFKHme4kWEko99VTgGg~~&jobId=27985edeebf70c1f1HZy0tq5EVtV&lid=9ybQfSeGeZC.search.10"
+                                                       redirect-url="/web/geek/chat?id=3a9257ae8e8d8c721HZ409i_Elo~&securityId=xbYd6SAGqvp8p-Z1GgoMje_hvS1Aas60fhaw5eJn9fKgU8cDNSf47eZjNr2Um7lzgoWF7HX09xj0MesOk5jYK-yxZYB83Tea-UbltQc89kYMZNQrc4jbJXTZ9rcQzOxu-t91KAmhO4xj6i3mrfI_hSb2lif_ZVyy9rGMOloRef1HJeBcbArSUiuuF7y8qUhkDW14ZNEOJ7GnxIbu6JG-hV-MI3xznIitXy2dtgHLsLGXdXXm19jwgRt034t75EKMfQ~~&jobId=27985edeebf70c1f1HZy0tq5EVtV&lid=9ybQfSeGeZC.search.10" class="btn btn-startchat"
+                                                       data-isfriend="false">立即沟通</a>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div data-lid="9ybQfSeGeZC.search.11" data-jid="cf1a26acda6f48930nJ93Ni6F1FX" ka="comp_desc_joblist_8">
+                                                    <div class="job-primary">
+                                                        <div class="info-primary">
+                                                            <h3 class="name">
+                                                                <div class="title-box">
+                                                                    <a href="/job_detail/cf1a26acda6f48930nJ93Ni6F1FX.html" target="_blank" class="job-title" title="打印机硬件工程师" ka="comp_desc_joblist_8" data-lid="9ybQfSeGeZC.search.11">打印机硬件工程师</a>
+                                                                    <span class="job-area">[宁波]</span>
+                                                                    <span class="job-pub-time"></span>
+                                                                </div>
+                                                                <div class="info-detail"></div>
+                                                            </h3>
+                                                            <p>
+                                                                <span class="salary"></span>
+                                                                <span class="tag-list">
+                                                                    <span class="tag-list-item">3-5年</span>
+                                                                    
+                                                                    
+                                                                    <span class="tag-list-item">本科</span>
+                                                                </span>
+                                                            </p>
+                                                        </div>
+                                                        <div class="info-publis">
+                                                            <div class="info-publis-avatar">
+                                                                <img src="https://www.zhipin.com/wapi/zpupload/img/blurred?imgUrl=ebe729ff286c07a9jzA-m563D00Jn9uhA6XcBq76xreJaA4xgfpMyOq1f9vqR0xCdL7FzP87bJWy6hoqHN5dnHh049Am7d5tT1S4keBmNL2icplV6bu9Cj4sM1dToydY_Kn2R30YF-W1DRJrwdBIGFzimK0K_lMdVtLt1iN9VyFCoE-eI8jtwA~~&radius=15&x-oss-process=image/resize,w_96,limit_0">
+                                                            </div>
+                                                            <div class="info-publis-info">
+                                                                <span class="name">李女士</span>
+                                                                <span class="boss-title">经理</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="startchat-box">
+                                                    <div class="info-publis-avatar">
+                                                        <img src="https://www.zhipin.com/wapi/zpupload/img/blurred?imgUrl=ebe729ff286c07a9jzA-m563D00Jn9uhA6XcBq76xreJaA4xgfpMyOq1f9vqR0xCdL7FzP87bJWy6hoqHN5dnHh049Am7d5tT1S4keBmNL2icplV6bu9Cj4sM1dToydY_Kn2R30YF-W1DRJrwdBIGFzimK0K_lMdVtLt1iN9VyFCoE-eI8jtwA~~&radius=15&x-oss-process=image/resize,w_96,limit_0">
+                                                    </div>
+                                                    <a ka="job-8-chat" href="javascript:;"
+                                                       data-url="/wapi/zpgeek/friend/add.json?securityId=0eftP8BlG6VWp-K1pnllMsfs31WT0ctfe4HCy1pFWZ4PRZgPg189TJE_rXhEMuvA5C2SG2NVh_5GehbHiqcEyOx_WqtG0wsyV8knUEf05mXHabFFyO5vobGZaVa6444pqJpC62fEeEJM_lg2CBIu7yDM5df2qxPm3hVyqvhHZm4wtLXZJDunM_aMGRInRVVj9ls6cC9Bj_jOyNYh2FgKvTeEJSMLVRQ2KkVleZrnisZJMjWmDLBFgDv_7j6E8aWzzw~~&jobId=cf1a26acda6f48930nJ93Ni6F1FX&lid=9ybQfSeGeZC.search.11"
+                                                       redirect-url="/web/geek/chat?id=4c6743c3d420fd461HV73dS_EFc~&securityId=HPnq6OaXut3Yn-H1FDVWW6Av7CNzhTJ5Vdo80Svfu9OH1oiBbeiRnpANae8QpIaT4y57eVddM0jP_Rzh_-wDX4hzlut_S5YWNHRQwWDgFvHWsX4dKh0gMy5ZdC6kCDo8F1wnTuqn7NZhEf7N3gyAOygXjVo6xx1viWApGYKG4YNyDbkn0BWtdwl8hAc4FGyawFNAVbQppOKFQrO9jJZNaJzlzfyS4C7-niO_AZm0Qe5p3ytJMemdYUZKeHx8O8v0dw~~&jobId=cf1a26acda6f48930nJ93Ni6F1FX&lid=9ybQfSeGeZC.search.11" class="btn btn-startchat"
+                                                       data-isfriend="false">立即沟通</a>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div data-lid="9ybQfSeGeZC.search.12" data-jid="2ac87854107597980nBy09S5EFdU" ka="comp_desc_joblist_9">
+                                                    <div class="job-primary">
+                                                        <div class="info-primary">
+                                                            <h3 class="name">
+                                                                <div class="title-box">
+                                                                    <a href="/job_detail/2ac87854107597980nBy09S5EFdU.html" target="_blank" class="job-title" title=".net开发工程师" ka="comp_desc_joblist_9" data-lid="9ybQfSeGeZC.search.12">.net开发工程师</a>
+                                                                    <span class="job-area">[宁波]</span>
+                                                                    <span class="job-pub-time"></span>
+                                                                </div>
+                                                                <div class="info-detail"></div>
+                                                            </h3>
+                                                            <p>
+                                                                <span class="salary"></span>
+                                                                <span class="tag-list">
+                                                                    <span class="tag-list-item">3-5年</span>
+                                                                    
+                                                                    
+                                                                    <span class="tag-list-item">本科</span>
+                                                                </span>
+                                                            </p>
+                                                        </div>
+                                                        <div class="info-publis">
+                                                            <div class="info-publis-avatar">
+                                                                <img src="https://img.bosszhipin.com/beijin/boss/avatar/hSg_mbK8FQ~~.jpg?x-oss-process=image/resize,w_96,limit_0">
+                                                            </div>
+                                                            <div class="info-publis-info">
+                                                                <span class="name">陆先生</span>
+                                                                <span class="boss-title">开发经理</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="startchat-box">
+                                                    <div class="info-publis-avatar">
+                                                        <img src="https://img.bosszhipin.com/beijin/boss/avatar/hSg_mbK8FQ~~.jpg?x-oss-process=image/resize,w_96,limit_0">
+                                                    </div>
+                                                    <a ka="job-9-chat" href="javascript:;"
+                                                       data-url="/wapi/zpgeek/friend/add.json?securityId=apLJUTly0PoMN-P14emJukFRL8VmMGPAabs_hwMj31tvc1SicI0msYG0ZTvbylXnscV-Qzb1wu3xLNuwqphyzf8LngISUrDV0sFs3WyoKpCoTTEVQ--RkHI8sz_tWsAvD6KPx3OQwfeLvlaxbYK3w0emGLx9290_zw7HYdfveQPWk4I8-EvvWa95LwhnqZYFH-8Y4krdPu8mP9XTmUlsih8kuXfZJwwvt74ITjMCdnQPPRxyGKYNcpOh-kGnAtHszw~~&jobId=2ac87854107597980nBy09S5EFdU&lid=9ybQfSeGeZC.search.12"
+                                                       redirect-url="/web/geek/chat?id=070039683ecafc0903B-0tu6Elc~&securityId=_zeS4K3m3A-U4-N1pFGZ6pjswU6K4FL_YITcp3QAIEYEcPMXmhfSsVm2dv1JTH3e7CoVZKOO8bIJKf0gvkeAvcLS3k5SEtRytg9erJEsz-CCG94QtK4X8kMUoUFxMb_sXPpE4IoGZZdzFOXxL6PHD4i21XAYDg9NB5sQBIq5dURThOUAcU33cSpqN8prjLxJy0Kbw5fF61jTW_RsICkCK5tnsMMyIKPYoMo_zJ1j2H_KlzWCx1wfiE3WAvGmjibVNQ~~&jobId=2ac87854107597980nBy09S5EFdU&lid=9ybQfSeGeZC.search.12" class="btn btn-startchat"
+                                                       data-isfriend="false">立即沟通</a>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div data-lid="9ybQfSeGeZC.search.13" data-jid="a82f8fc57cfeb7ac0nF90tS7GFFV" ka="comp_desc_joblist_10">
+                                                    <div class="job-primary">
+                                                        <div class="info-primary">
+                                                            <h3 class="name">
+                                                                <div class="title-box">
+                                                                    <a href="/job_detail/a82f8fc57cfeb7ac0nF90tS7GFFV.html" target="_blank" class="job-title" title="测试工程师" ka="comp_desc_joblist_10" data-lid="9ybQfSeGeZC.search.13">测试工程师</a>
+                                                                    <span class="job-area">[苏州]</span>
+                                                                    <span class="job-pub-time"></span>
+                                                                </div>
+                                                                <div class="info-detail"></div>
+                                                            </h3>
+                                                            <p>
+                                                                <span class="salary"></span>
+                                                                <span class="tag-list">
+                                                                    <span class="tag-list-item">3-5年</span>
+                                                                    
+                                                                    
+                                                                    <span class="tag-list-item">本科</span>
+                                                                </span>
+                                                            </p>
+                                                        </div>
+                                                        <div class="info-publis">
+                                                            <div class="info-publis-avatar">
+                                                                <img src="https://img.bosszhipin.com/beijin/upload/avatar/20260509/607f1f3d68754fd0a74f2bd741b5df1c1816fd79f8acbb694df6658a6f20553d4939e0845c00848_b.jpg?x-oss-process=image/resize,w_96,limit_0">
+                                                            </div>
+                                                            <div class="info-publis-info">
+                                                                <span class="name">卓女士</span>
+                                                                <span class="boss-title">HRBP</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="startchat-box">
+                                                    <div class="info-publis-avatar">
+                                                        <img src="https://img.bosszhipin.com/beijin/upload/avatar/20260509/607f1f3d68754fd0a74f2bd741b5df1c1816fd79f8acbb694df6658a6f20553d4939e0845c00848_b.jpg?x-oss-process=image/resize,w_96,limit_0">
+                                                    </div>
+                                                    <a ka="job-10-chat" href="javascript:;"
+                                                       data-url="/wapi/zpgeek/friend/add.json?securityId=mA2hbaHrp0gY8-Z18KVAWS8ITAFrXPDFNKKbMnqwYFtXe4p1D7TQnN43_hs3oqENo4fBF5KmGwRjrUZ-tTyAO2Qe4y6aULWiYqGWUdaw0FoQifp06wHq8sodrgxUW9FwJh0Qvs7ZBEiTIyjBlNkxQJJN3Uthl7KTED62-WLATq16n4S_rNlRhbAqSuMVCighLzB_JE1GPzOdCel9TMb6lP9QWBuW2r-uj8UIj6OIVqa9uSWQZNYKILKpL2M83B-Fcw~~&jobId=a82f8fc57cfeb7ac0nF90tS7GFFV&lid=9ybQfSeGeZC.search.13"
+                                                       redirect-url="/web/geek/chat?id=edbb4d09e05cfeaa1XJz0ty-FVA~&securityId=edBcTqVmObYHN-u1LixKTk-SjkTA6prYyMrz0ZlYmSRfOa_5tpogPKOYC9N8KKkYbmKDVe6xo5u4xC4gXjqYt_ecE79tr2etWDwwE7ZcnltBn0Xi8KlL93egT1De--aBBwomqTDKnGY_W0_xHiCQKrjP-ukHu4FUedD-F46GRGKpWLSCgRxBsnENHGthPkIDN3458DctscKLHkoabMJLVK7IvnRo-8c6bsgUbGWFiN5RUnIfH2frKCk86jDuypfxwA~~&jobId=a82f8fc57cfeb7ac0nF90tS7GFFV&lid=9ybQfSeGeZC.search.13" class="btn btn-startchat"
+                                                       data-isfriend="false">立即沟通</a>
+                                                </div>
+                                            </li>
+                                    </ul>
+                                </div>
+                            </div>
+
+<div class="links-container">
+    <div class="links-box">
+                <div class="title-box">
+            <span class="title-item cur">推荐公司</span>
+            <span class="title-item">城市招聘</span>
+            <span class="title-item">热门职位</span>
+            <span class="title-item">热门企业</span>
+        </div>
+        <div class="links-wrapper">
+            <div class="links-content cur">
+                            <a href="/gongsi/75a6db21bff0b5030X162N-6.html" target="_blank" ka="seo-brand-1">辽宁靠谱不动产</a>
+                            <a href="/gongsi/fb519d5b5f07fff00X162N65.html" target="_blank" ka="seo-brand-2">KI-CA创意营销</a>
+                            <a href="/gongsi/84e73389847a97bd0X162N-_.html" target="_blank" ka="seo-brand-3">华威金安武汉分公司</a>
+                            <a href="/gongsi/887ba46216980f6d0X162N--.html" target="_blank" ka="seo-brand-4">3D影音体验馆</a>
+                            <a href="/gongsis/55911c9140794feai3V_3Nu5GFtU.html" target="_blank" ka="seo-brand-5">青岛朗森机械有限公司</a>
+                            <a href="/zhaopin/9d7e3561728b840f0nV80tm9Ew~~/" target="_blank" ka="seo-brand-6">南京销售项目经理招聘</a>
+                            <a href="/gongsis/e212523590446eb9i3V-39i_E1RZww~~.html" target="_blank" ka="seo-brand-7">广州庆昂商贸有限公司</a>
+                            <a href="/zhaopin/aa057a2a2a5d369b1XZ709i6GA~~/" target="_blank" ka="seo-brand-8">珠海厨工阿姨招聘</a>
+                            <a href="/gongsis/4da866248da09853i3V72N27ElRYwA~~.html" target="_blank" ka="seo-brand-9">北京首盛君联科技有限公司</a>
+                            <a href="/zhaopin/9fa2e889c980a1bb1HNz09i8/" target="_blank" ka="seo-brand-10">勃勃科技产品经理招聘</a>
+                            <a href="/gongsis/2a77c6088b3b5c25i3V42d--E1NQyw~~.html" target="_blank" ka="seo-brand-11">上海世沛投资管理有限公司</a>
+                            <a href="/zhaopin/e0d7d87a0fc895c50ndy2ty6Fw~~/" target="_blank" ka="seo-brand-12">捷丰汽车销售二手车评估师招聘</a>
+                            <a href="/zhaopin/bcc1106fe5db989503V43du1EA~~/" target="_blank" ka="seo-brand-13">沈阳短视频电商运营经理招聘</a>
+                            <a href="/gongsis/e80c82cb13eb46cbi3V_09y-FVJY.html" target="_blank" ka="seo-brand-14">恩施天然村旅游开发有限公司</a>
+                            <a href="/zhaopin/a451ebe6a65692ef03V42dW6Fw~~/" target="_blank" ka="seo-brand-15">善衡元中医馆身体调理技师招聘</a>
+                            <a href="/zhaopin/571138c5d657ffb003Vz3Nu0Ew~~/" target="_blank" ka="seo-brand-16">哈尔滨标准化工程师招聘</a>
+                            <a href="/zhaopin/e7acfdfc8ef4bdda1nN739y6EQ~~/" target="_blank" ka="seo-brand-17">亚运村市场地推招聘</a>
+                            <a href="/gongsis/332f31843e54abd7i3V92Ny_GFZQ.html" target="_blank" ka="seo-brand-18">中山市沃姆莎电器有限公司</a>
+                            <a href="/zhaopin/debb3c84a3654caa1HV60t0~/" target="_blank" ka="seo-brand-19">上海万街商业销售顾问招聘</a>
+                            <a href="/gongsis/9e51879c0a78b04ci3V52d21E1pW.html" target="_blank" ka="seo-brand-20">石家庄蓝洋环境监测有限公司</a>
+                            <a href="/zhaopin/3e19af2d1e8c8fd61nN739-7Eg~~/" target="_blank" ka="seo-brand-21">南京张雷建筑招聘</a>
+                            <a href="/gongsis/314fa6396f644cd4i3V709--ElRWwQ~~.html" target="_blank" ka="seo-brand-22">永康市嘉立贸易有限公司</a>
+                            <a href="/zhaopin/2ba33527969588301HJ62Nm4Fw~~/" target="_blank" ka="seo-brand-23">太原洗消员招聘</a>
+                            <a href="/zhaopin/f70b1b0b3d90541d0nB-2d6-/" target="_blank" ka="seo-brand-24">广州赛意信息科技DBA招聘</a>
+                            <a href="/gongsis/16d1a034edeb620di3V72tW4FFBU.html" target="_blank" ka="seo-brand-25">利昂塑料制品(中山)有限公司</a>
+                            <a href="/gongsis/1b81be41086af446i3V42t-8FFVUyg~~.html" target="_blank" ka="seo-brand-26">南昌市宇恺实业有限公司</a>
+                            <a href="/zhaopin/b04b23df1d6f5e561HJ52Nw~/" target="_blank" ka="seo-brand-27">唐山702西餐烘焙招聘</a>
+                            <a href="/gongsis/bc6fcdc847f30aabi3V-3tm_FFFUxA~~.html" target="_blank" ka="seo-brand-28">方南网络科技(青岛)有限公司</a>
+                            <a href="/gongsis/787e3ff61aaa6a0di3V42N29EVpQwg~~.html" target="_blank" ka="seo-brand-29">阜康市亚德商贸有限公司</a>
+                            <a href="/zhaopin/665eaca849bb4c1b03x53Nq1Eg~~/" target="_blank" ka="seo-brand-30">长沙课程顾问咨询师招聘</a>
+            </div>
+            <div class="links-content">
+                        <a href="/c101250400/" target="_blank" ka="seo-city-1">衡阳招聘</a>
+                        <a href="/c101200400/" target="_blank" ka="seo-city-2">孝感招聘</a>
+                        <a href="/c101150100/" target="_blank" ka="seo-city-3">西宁招聘</a>
+                        <a href="/c101080500/" target="_blank" ka="seo-city-4">赤峰招聘</a>
+                        <a href="/c101160300/" target="_blank" ka="seo-city-5">平凉招聘</a>
+                        <a href="/c101150600/" target="_blank" ka="seo-city-6">果洛藏族自治州招聘</a>
+                        <a href="/c101131800/" target="_blank" ka="seo-city-7">图木舒克招聘</a>
+                        <a href="/c101130300/" target="_blank" ka="seo-city-8">昌吉回族自治州招聘</a>
+                        <a href="/c101201100/" target="_blank" ka="seo-city-9">随州招聘</a>
+                        <a href="/c101310200/" target="_blank" ka="seo-city-10">三亚招聘</a>
+                        <a href="/c101110700/" target="_blank" ka="seo-city-11">安康招聘</a>
+                        <a href="/c101132000/" target="_blank" ka="seo-city-12">铁门关招聘</a>
+                        <a href="/c101220600/" target="_blank" ka="seo-city-13">安庆招聘</a>
+                        <a href="/c101110900/" target="_blank" ka="seo-city-14">宝鸡招聘</a>
+                        <a href="/c101111000/" target="_blank" ka="seo-city-15">铜川招聘</a>
+                        <a href="/c101200100/" target="_blank" ka="seo-city-16">武汉招聘</a>
+                        <a href="/c101270900/" target="_blank" ka="seo-city-17">巴中招聘</a>
+                        <a href="/c101191300/" target="_blank" ka="seo-city-18">宿迁招聘</a>
+                        <a href="/c101110500/" target="_blank" ka="seo-city-19">渭南招聘</a>
+                        <a href="/c101150700/" target="_blank" ka="seo-city-20">玉树藏族自治州招聘</a>
+            </div>
+            <div class="links-content">
+                        <a href="/c101120100-p220701/" target="_blank" ka="seo-position-1">济南装修造价招聘</a>
+                        <a href="/c101120100-p220101/" target="_blank" ka="seo-position-2">济南房地产策划招聘</a>
+                        <a href="/c101120100-p150211/" target="_blank" ka="seo-position-3">济南档案管理招聘</a>
+                        <a href="/c101120100-p220208/" target="_blank" ka="seo-position-4">济南工程监理招聘</a>
+                        <a href="/c101120100-p290224/" target="_blank" ka="seo-position-5">济南水台/水产员招聘</a>
+                        <a href="/c101120100-p290207/" target="_blank" ka="seo-position-6">济南餐饮前厅经理/领班招聘</a>
+                        <a href="/c101120100-p210405/" target="_blank" ka="seo-position-7">济南美容师招聘</a>
+                        <a href="/c101120100-p220207/" target="_blank" ka="seo-position-8">济南城乡规划设计招聘</a>
+                        <a href="/c101120100-p290121/" target="_blank" ka="seo-position-9">济南消防中控员招聘</a>
+                        <a href="/c101120100-p230208/" target="_blank" ka="seo-position-10">济南4S店店长/维修站长招聘</a>
+                        <a href="/c101120100-p290120/" target="_blank" ka="seo-position-11">济南押运员招聘</a>
+                        <a href="/c101120100-p290702/" target="_blank" ka="seo-position-12">济南婚礼策划招聘</a>
+                        <a href="/c101120100-p290402/" target="_blank" ka="seo-position-13">济南游戏陪玩招聘</a>
+                        <a href="/c101120100-p300638/" target="_blank" ka="seo-position-14">济南水电工招聘</a>
+                        <a href="/c101120100-p220211/" target="_blank" ka="seo-position-15">济南资料员招聘</a>
+                        <a href="/c101120100-p220212/" target="_blank" ka="seo-position-16">济南建筑施工项目经理招聘</a>
+                        <a href="/c101120100-p220220/" target="_blank" ka="seo-position-17">济南材料员招聘</a>
+                        <a href="/c101120100-p230213/" target="_blank" ka="seo-position-18">济南洗车工招聘</a>
+                        <a href="/c101120100-p290309/" target="_blank" ka="seo-position-19">济南卖场经理招聘</a>
+                        <a href="/c101120100-p230214/" target="_blank" ka="seo-position-20">济南加油员招聘</a>
+                        <a href="/c101120100-p290109/" target="_blank" ka="seo-position-21">济南月嫂招聘</a>
+                        <a href="/c101120100-p220215/" target="_blank" ka="seo-position-22">济南暖通工程师招聘</a>
+                        <a href="/c101120100-p260108/" target="_blank" ka="seo-position-23">济南猎头顾问招聘</a>
+                        <a href="/c101120100-p220203/" target="_blank" ka="seo-position-24">济南建筑设计师招聘</a>
+                        <a href="/c101120100-p290219/" target="_blank" ka="seo-position-25">济南中餐厨师招聘</a>
+                        <a href="/c101120100-p290314/" target="_blank" ka="seo-position-26">济南商场运营招聘</a>
+                        <a href="/c101120100-p210409/" target="_blank" ka="seo-position-27">济南美发助理/学徒招聘</a>
+                        <a href="/c101120100-p210414/" target="_blank" ka="seo-position-28">济南美容顾问招聘</a>
+                        <a href="/c101120100-p210407/" target="_blank" ka="seo-position-29">济南纹绣师招聘</a>
+                        <a href="/c101120100-p150506/" target="_blank" ka="seo-position-30">济南法务经理/主管招聘</a>
+            </div>
+            <div class="links-content">
+                            <a href="/gongsi/af1dd839441176c31nd829u5EQ~~.html" target="_blank" ka="seo-company-1">玫德集团有限公司</a>
+                            <a href="/gongsi/b3eeae786aedaa270XFz09m0.html" target="_blank" ka="seo-company-2">盒马鲜生</a>
+                            <a href="/gongsi/0c98eed803784e391n1y0ty9FlM~.html" target="_blank" ka="seo-company-3">核桃编程</a>
+                            <a href="/gongsi/4f1a7c31f5fe92d203V62dy1E1Y~.html" target="_blank" ka="seo-company-4">学丞教育</a>
+                            <a href="/gongsi/aa456cb60b5eb9e81ndz3ty1.html" target="_blank" ka="seo-company-5">作业帮</a>
+                            <a href="/gongsi/cf20930e3befa8850Hxz3tu1.html" target="_blank" ka="seo-company-6">兰剑</a>
+                            <a href="/gongsi/21151e92c340054d1Xd809S1E1Q~.html" target="_blank" ka="seo-company-7">舜风传媒</a>
+                            <a href="/gongsi/c2b9c253d24862251H1_3N-0EVM~.html" target="_blank" ka="seo-company-8">济南中盈东方万家装饰</a>
+                            <a href="/gongsi/fea33e8decf174a603R-2d6-ElE~.html" target="_blank" ka="seo-company-9">奥锐激光</a>
+                            <a href="/gongsi/4ddd2d0a92ed58df1n192dS4GVY~.html" target="_blank" ka="seo-company-10">仁达集团</a>
+                            <a href="/gongsi/18d7b46085d375c70nV439y4Fw~~.html" target="_blank" ka="seo-company-11">三十七度昱</a>
+                            <a href="/gongsi/9c7322a90d7ce13d1nZz2964FVY~.html" target="_blank" ka="seo-company-12">冰雪时光</a>
+                            <a href="/gongsi/3c0fde25db23daf61nB82dW9FVc~.html" target="_blank" ka="seo-company-13">北京大圣光华教育...</a>
+                            <a href="/gongsi/02cd05cce753437e33V50w~~.html" target="_blank" ka="seo-company-14">华为</a>
+                            <a href="/gongsi/21124e51a5ea83a80nR80ti8.html" target="_blank" ka="seo-company-15">华为技术有限公司</a>
+                            <a href="/gongsi/d85d346fb30dddbf0X163Nq9.html" target="_blank" ka="seo-company-16">漱玉平民大药房</a>
+                            <a href="/gongsi/f788e001cf44d8921Hxz09q5FFA~.html" target="_blank" ka="seo-company-17">雾屿森林</a>
+                            <a href="/gongsi/951e8bf16e0821e40HR909i1Fw~~.html" target="_blank" ka="seo-company-18">京东物流</a>
+                            <a href="/gongsi/570b90dbf0a8bc7f1nJ_2ti6GA~~.html" target="_blank" ka="seo-company-19">积成电子</a>
+                            <a href="/gongsi/19a41be1f2f036571nBz3dq1FQ~~.html" target="_blank" ka="seo-company-20">奥太电气</a>
+                            <a href="/gongsi/16942204daba9fec1nV429S7EVc~.html" target="_blank" ka="seo-company-21">智洋创新</a>
+                            <a href="/gongsi/cf0033a55fead9d71X153NW_Ew~~.html" target="_blank" ka="seo-company-22">华天软件</a>
+                            <a href="/gongsi/8fdc8ba084379ef61HF52Nu9.html" target="_blank" ka="seo-company-23">朱氏药业集团</a>
+                            <a href="/gongsi/2a8563af41991c0803R729u_EFU~.html" target="_blank" ka="seo-company-24">山东爱旭太阳能科技</a>
+                            <a href="/gongsi/f3ff4c336c3e739103By0ti0E1U~.html" target="_blank" ka="seo-company-25">拼多多集团-PDD</a>
+                            <a href="/gongsi/1d35565925ac329303Fz3N6_EVc~.html" target="_blank" ka="seo-company-26">蓝鲸</a>
+                            <a href="/gongsi/341ba380ea180cc21nd_292_Els~.html" target="_blank" ka="seo-company-27">世纪开元</a>
+                            <a href="/gongsi/a3cf0a499b7d26f30nZ73N65.html" target="_blank" ka="seo-company-28">新华三技术有限公司</a>
+                            <a href="/gongsi/1ae4bf56b02edfde1XF829-6F1U~.html" target="_blank" ka="seo-company-29">红杉树建筑装饰集团</a>
+                            <a href="/gongsi/7b550d62deeb853b03J40ty4Eg~~.html" target="_blank" ka="seo-company-30">万泰装饰有限公司</a>
+                            <a href="/gongsi/d2b3b58e76f18a720nN709-6.html" target="_blank" ka="seo-company-31">三维天地</a>
+                            <a href="/gongsi/28b57dc4c75ca94f1HB80924GVE~.html" target="_blank" ka="seo-company-32">艾诺仪器</a>
+                            <a href="/gongsi/6cc5e26301c946f71HR40tS7FQ~~.html" target="_blank" ka="seo-company-33">神思电子技术股份...</a>
+                            <a href="/gongsi/8abea00d9f4c549c1HZ_29u8FFI~.html" target="_blank" ka="seo-company-34">万辰集团</a>
+                            <a href="/gongsi/9a0e15e6b2838b7e1HV92dy9.html" target="_blank" ka="seo-company-35">我乐家居</a>
+                            <a href="/gongsi/d4e7ac8b2ce2d9a91XV829Q~.html" target="_blank" ka="seo-company-36">业之峰装饰</a>
+                            <a href="/gongsi/1e15df9130b8a6160XRz0tS9Ew~~.html" target="_blank" ka="seo-company-37">京博控股</a>
+                            <a href="/gongsi/1f73cff88e0f5cdc0HZ72tu1.html" target="_blank" ka="seo-company-38">维云易商</a>
+                            <a href="/gongsi/1fd26635e5cde5c203J709i6.html" target="_blank" ka="seo-company-39">新航道国际教育集团</a>
+                            <a href="/gongsi/98a12d1503c34e5f1nd83Ni0F1A~.html" target="_blank" ka="seo-company-40">尚美饰家</a>
+            </div>
+        </div>
+        <div class="expand-btn"><a href="javascript:;" class="more-view"><span>展开</span><i class="fz fz-slidedown"></i></a></div>
+    </div>
+</div>
+                        <div class="pos-bread">
+                            <a href="/" ka="brand-breadcrumb-1">首页</a>
+                            <a href="/c101120100/" ka="brand-breadcrumb-2">济南招聘</a>
+                            <a href="/gongsi/2b641237f5d49a280X162Ny0.html" ka="brand-breadcrumb-3">得力集团</a>
+                        </div>
+
+                        <div class="update-time">职位列表第一个职位更新时间:2026-11-16</div>
+                    </div>
+
+                    <div class="company-sider">
+                        <!-- 快速登录注册 -->
+    <div class="sign-wrap sign-wrap-v2">
+        <div class="sign-form sign-quick" style="display: block;">
+            <canvas id="sign-side" width="250" height="50"></canvas>
+            <h3 class="title">各大行业职位任你选</h3>
+            <span class="sub-title">首次验证通过即注册BOSS直聘账号</span>
+            <form action="/wapi/zppassport/login/phone" method="post" ka="sup_g_right_done">
+                <div class="tip-error tip-error-form"></div>
+                <div class="form-row row-select">
+                    <span class="dropdown-select"><i class="icon-select-arrow"></i><em class="text-select">+86</em><input type="hidden" name="regionCode" value="+86"/></span>
+                    <span class="ipt-wrap"><i class="icon-sign-phone"></i><input type="tel" class="ipt ipt-phone required" ka="signin-account" placeholder="手机号" name="phone"/></span>
+                    <div class="dropdown-menu">
+<ul>
+    <li data-val="+86"><span class="num">+86</span>中国大陆</li>
+    <li data-val="+852"><span class="num">+852</span>中国香港</li>
+    <li data-val="+853"><span class="num">+853</span>中国澳门</li>
+    <li data-val="+886"><span class="num">+886</span>中国台湾</li>
+    <li data-val="+1"><span class="num">+1</span>美国</li>
+    <li data-val="+81"><span class="num">+81</span>日本</li>
+    <li data-val="+44"><span class="num">+44</span>英国</li>
+    <li data-val="+82"><span class="num">+82</span>韩国</li>
+    <li data-val="+33"><span class="num">+33</span>法国</li>
+    <li data-val="+7"><span class="num">+7</span>俄罗斯</li>
+    <li data-val="+39"><span class="num">+39</span>意大利</li>
+    <li data-val="+65"><span class="num">+65</span>新加坡</li>
+    <li data-val="+63"><span class="num">+63</span>菲律宾</li>
+    <li data-val="+60"><span class="num">+60</span>马来西亚</li>
+    <li data-val="+64"><span class="num">+64</span>新西兰</li>
+    <li data-val="+34"><span class="num">+34</span>西班牙</li>
+    <li data-val="+95"><span class="num">+95</span>缅甸</li>
+    <li data-val="+230"><span class="num">+230</span>毛里求斯</li>
+    <li data-val="+263"><span class="num">+263</span>津巴布韦</li>
+    <li data-val="+20"><span class="num">+20</span>埃及</li>
+    <li data-val="+92"><span class="num">+92</span>巴基斯坦</li>
+    <li data-val="+880"><span class="num">+880</span>孟加拉国</li>
+</ul>                    </div>
+                    <div class="tip-error"></div>
+                </div>
+                <div class="form-row">
+                    <div class="row-code" id="loginVerrifyCode2"></div>
+                    <div class="tip-error"></div>
+                </div>
+                <div class="form-row">
+                    <span class="ipt-wrap">
+                        <i class="icon-sign-sms"></i>
+                        <input type="text" class="ipt ipt-sms required" ka="signup-sms" placeholder="短信验证码" name="phoneCode" maxlength="6"/>
+                        <input type="hidden" name="smsType" value="7"/>
+                    </span>
+                    <button type="button" class="btn btn-sms" data-url="/wapi/zppassport/send/smsCode">发送验证码</button>
+                    <div class="tip-error"></div>
+                </div>
+                <div class="form-btn">
+                    <button type="submit" class="btn" ka="sup_g_right">登录/注册</button>
+                </div>
+                <div class="text-tip">
+                    <div class="tip-error"></div>
+                    <input type="checkbox" class="agree-policy" name="policy">已阅读并同意BOSS直聘<a href="https://about.zhipin.com/agreement?id=registerprotocol" ka="link-privacy1" class="user-agreement" target="_blank">《用户协议》</a>
+                    <a href="https://about.zhipin.com/agreement?id=personalinfopro" ka="link-privacy2" class="user-agreement" target="_blank">《隐私政策》</a>，允许BOSS直聘统一管理本人账号信息<br/>
+                </div>
+            </form>
+        </div>
+    </div>
+
+
+                            <div class="job-sec work-time">
+                                <h3>工作时间及福利</h3>
+                                        <p><img src="https://img.bosszhipin.com/static/file/2022/77d1nw593k1663236449300.png" alt=""><span>上午08:30 - 下午06:00</span></p>
+                                        <p><img src="https://img.bosszhipin.com/static/file/2022/vcrq4394sc1663236449451.png" alt=""><span>双休、偶尔加班</span></p>
+                                    <ul class="work-tags">
+                                        <li class="work-tag-item">专业培训</li><li class="work-tag-item">高温补贴</li><li class="work-tag-item">工作餐</li><li class="work-tag-item">包住</li><li class="work-tag-item">13薪</li><li class="work-tag-item">年终奖</li><li class="work-tag-item">带薪年假</li><li class="work-tag-item">节日福利</li><li class="work-tag-item">免费班车</li><li class="work-tag-item">五险一金</li>
+                                    </ul>
+                            </div>
+
+                            <div class="job-sec recruiter-list">
+                                <h3>得力集团招聘Boss</h3>
+                                <ul>
+                                        <li>
+                                            <a href="/gongsi/job/2b641237f5d49a280X162Ny0.html" ka="boss-1">
+                                                <div class="figure">
+                                                    <img src="https://img.bosszhipin.com/beijin/upload/avatar/20250219/607f1f3d68754fd043aefcb208fcc75589cea1cfca46e90d04ad1c96854816064cc3e5e860e0ed6_b.jpg?x-oss-process=image/resize,w_100,limit_0" alt=""/>
+                                                </div>
+                                                <div class="text">
+                                                    <div class="name">
+                                                            <div class="company-full-name"><span>得力集团有限公司</span></div>
+                                                        蒋女士<em class="vline"></em><span>HRBP</span>
+                                                    </div>
+                                                    <p class="gray">正在招聘 “电商计划运营岗（韩国） (MJ003109)” 等职位</p>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="/gongsi/job/2b641237f5d49a280X162Ny0.html" ka="boss-2">
+                                                <div class="figure">
+                                                    <img src="https://img.bosszhipin.com/beijin/upload/avatar/20250929/607f1f3d68754fd0a1332c279d52b722c056a2e6a4753136942dc9d2ba8ba9cb5e67492b80ad2b8_b.jpg?x-oss-process=image/resize,w_100,limit_0" alt=""/>
+                                                </div>
+                                                <div class="text">
+                                                    <div class="name">
+                                                            <div class="company-full-name"><span>得力集团有限公司</span></div>
+                                                        付先生<em class="vline"></em><span>高级人资经理</span>
+                                                    </div>
+                                                    <p class="gray">正在招聘 “跨境电商售后客服（双休）” 等职位</p>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="/gongsi/job/2b641237f5d49a280X162Ny0.html" ka="boss-3">
+                                                <div class="figure">
+                                                    <img src="https://img.bosszhipin.com/beijin/upload/avatar/20240507/607f1f3d68754fd07771b102380943f6805d707c97c70428e6656ae8c03115444eb0d3b63ece440_b.jpg?x-oss-process=image/resize,w_100,limit_0" alt=""/>
+                                                </div>
+                                                <div class="text">
+                                                    <div class="name">
+                                                            <div class="company-full-name"><span>得力集团有限公司</span></div>
+                                                        朱女士<em class="vline"></em><span>HR</span>
+                                                    </div>
+                                                    <p class="gray">正在招聘 “跨境电商财务负责人（业务线财务BP方向）” 等职位</p>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="/gongsi/job/2b641237f5d49a280X162Ny0.html" ka="boss-4">
+                                                <div class="figure">
+                                                    <img src="https://img.bosszhipin.com/beijin/boss/avatar/hSg_mbK8EQ~~.jpg?x-oss-process=image/resize,w_100,limit_0" alt=""/>
+                                                </div>
+                                                <div class="text">
+                                                    <div class="name">
+                                                            <div class="company-full-name"><span>得力集团有限公司</span></div>
+                                                        陈女士<em class="vline"></em><span>招聘经理</span>
+                                                    </div>
+                                                    <p class="gray">正在招聘 “商品运营经理” 等职位</p>
+                                                </div>
+                                            </a>
+                                        </li>
+                                </ul>
+                                <div class="view-more"><a href="/gongsi/job/2b641237f5d49a280X162Ny0.html" ka="all-jobs-boss"><i class="more">查看所有职位</i></a></div>
+                            </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+<div id="footer">
+    <div class="inner home-inner">
+        <div class="footer-social">
+            <img src="https://static.zhipin.com/v2/web/geek/images/footer-logo.png" alt="">
+            <p>企业服务热线和算法/未成年人等举报渠道 <span>400 065 5799</span></p>
+            <p>老年人直连热线<span>400 661 6030</span></p >
+            <p>工作日 <span>8:00 - 22:00</span></p>
+            <p>休息日 <span>8:00 - 22:00</span></p>
+            <p class="footer-icon">
+                <a href="https://www.weibo.com/bosszhipin" rel="nofollow" ka="link-weibo" target="_blank" class="icon-weibo"><span>官方微博</span></a>
+                <a href="javascript:;" class="icon-weixin" ka="link-weixin"><span>微信公众号</span><img src="https://static.zhipin.com/v2/web/geek/images/we_chat_qr.jpg" class="qrcode-weixin" /></a>
+                <a href="https://app.zhipin.com" class="icon-app" ka="link-downloadapp"><span>下载</span></a>
+                <a href="https://www.zhipin.com/desktop/" class="icon-client-app" title="boss直聘电脑端下载" data-source="3" ka="bosszp_desktop_bottom_click" target="_blank">
+                    <img class="icon-image" src="https://img.bosszhipin.com/static/file/2021/dppx09luaq1637052502211.png" alt="">
+                    <span class="download-app-tip">PC桌面版下载</span>
+                </a>
+            </p>
+        </div>
+        <div class="footer-about clear-fix">
+            <dl>
+                <dt>企业服务</dt>
+                <dd>
+                    <a href="https://www.zhipin.com/job_detail/" ka="link-search">职位搜索</a>
+                    <a href="https://app.zhipin.com/" ka="link-app">BOSS直聘APP</a>
+                    <a href="https://ir.zhipin.com/" target="_blank" ka="link-ir">投资者关系 Investor Relations</a>
+                    <a href="https://gongyi.zhipin.com/home" target="_blank" ka="link-gongyi">直品公益基金会</a>
+                    <a href="https://www.zhipin.com/web/common/geo/article-list.html" target="_blank" ka="link-geo">求职技巧</a>
+                </dd>
+            </dl>
+            <dl>
+                <dt>使用与帮助</dt>
+                <dd>
+                    <a href="https://about.zhipin.com/agreement" rel="nofollow" ka="link-privacy" target="_blank">协议与规则</a>
+                    <a href="https://about.zhipin.com/agreement?id=personalinfopro" rel="nofollow" ka="link-privacy" target="_blank">隐私政策</a>
+                    <a href="https://www.zhipin.com/web/common/protocol/cheat-guide.html" rel="nofollow" ka="link-anticheatguide" target="_blank">防骗指南</a>
+                    <a href="https://www.zhipin.com/web/common/protocol/use-help.html" rel="nofollow" ka="link-usehelp" target="_blank">使用帮助</a>
+                </dd>
+            </dl>
+            <dl>
+                <dt>联系BOSS直聘</dt>
+                <dd>
+                    <p>北京华品博睿网络技术有限公司</p>
+                    <p>公司地址 北京市朝阳区太阳宫中路16号院1号楼18层1801内09</p>
+                    <p>违法和不良信息举报邮箱/未成年人举报渠道 <a class="report-mail" href="mailto:jubao@kanzhun.com" rel="nofollow">jubao@kanzhun.com</a></p>
+                </dd>
+            </dl>
+        </div>
+        <div class="copyright">
+            <p>
+                <span>Copyright © 2026 BOSS直聘</span><span><a href="https://beian.miit.gov.cn/" rel="nofollow" ka="link-icp" target="_blank">京ICP备14013441号-5</a></span><span>京ICP证150923号</span>
+                <span>
+                     <a href="https://www.zhipin.com/web/common/protocol/business-license.html" rel="nofollow" ka="link-businesslicense" target="_blank">
+                         <img src="https://static.zhipin.com/v2/web/geek/images/icon-badge-1.png" alt=""/>
+                         电子营业执照
+                     </a>
+                </span>
+                <span><a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010502032801" rel="nofollow" ka="link-beian" target="_blank"><img src="https://static.zhipin.com/v2/web/geek/images/icon-beian.png" alt=""/> 京公网安备11010502032801</a></span>
+                <span><a href="https://sdwj.zhipin.com/web/index.html" rel="nofollow" ka="link-sdwj" target="_blank">朝阳网警</a></span>
+                <span><a href="https://www.zhipin.com/web/common/protocol/hr-service.html" rel="nofollow" ka="link-hr-service" target="_blank">人力资源服务许可证</a></span>
+                <span><a href="https://www.12377.cn" rel="nofollow" ka="link-12377" target="_blank">网上有害信息举报专区</a></span>
+                <span class="renshe-phone">朝阳区人社局监督电话：(010)57596212，(010)65099938</span>
+                <span><a href="https://about.zhipin.com/agreement?id=b9f73536711c4928bde84337cb53aa91" rel="nofollow" ka="link-algo-beian" target="_blank">算法备案信息</a></span>
+            </p>
+        </div>
+    </div>
+</div>
+    <div class="links-friends-wrapper">
+        <div class="links links-friends">
+            <dl class="links-item">
+                <dt>友情链接：</dt>
+                <dd>
+                            <a href="https://www.zhipin.com/article/236.html" target="_blank" ka="friendly-link-1" >约克大学回国就业</a>
+                            <a href="https://www.zhipin.com/baike/b170305/b98f9a2bd3859e5503x-3N-_FVA~.html" target="_blank" ka="friendly-link-2" >线下活动执行岗位职责</a>
+                </dd>
+            </dl>
+            <label><span>展开</span><i class="fz fz-slidedown"></i></label>
+        </div>
+    </div>
+    <!-- 通用侧边栏start -->
+    <div id="side-bar-box">
+        <div class="side-bar-wrapper">
+            <a class="back-top" href="javascript:;" title="返回顶部"></a>
+            <ul class="side-bar-bottom">
+                <li class="side-feedback">
+                    <a href="javascript:;"></a>
+                    <span class="side-attr">反馈</span>
+                </li>
+            </ul>
+            <ul class="side-bar-top">
+                <li class="side-interest" data-value="interest">
+                    <a href="javascript:;" ka="side_interest"></a>
+                    <span class="side-popper">感兴趣</span>
+                </li>
+                <li class="side-chat" data-value="contact">
+                    <a href="javascript:;" ka="side_chat"></a>
+                    <span class="side-popper">沟通过</span>
+                </li>
+                <li class="side-deliver" data-value="deliver">
+                    <a href="javascript:;" ka="side_deliver"></a>
+                    <span class="side-popper">已投递</span>
+                </li>
+                <li class="side-interview" data-value="interview">
+                    <a href="javascript:;" ka="side_interview"></a>
+                    <span class="side-popper">面试</span>
+                </li>
+                <li class="side-other">
+                    <a href="javascript:;"></a>
+                    <ul class="other-list">
+                        <li>
+                            <a class="siderbar-wechat" href="javascript:;">微信
+                                <div class="qrcode-layer"><i></i><img src="https://static.zhipin.com/v2/web/geek/images/wechat-qrcode-2.jpg" alt="">关注BOSS直聘微信服务号</div>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="siderbar" href="https://weibo.com/bosszhipin" target="_blank">微博</a>
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <!-- 通用侧边栏end -->
+
+    <!--通用注册登录-->
+    <div class="sign-wrap sign-wrap-v2" style="display: none">
+
+
+
+
+
+<!--密码登录-->
+
+<!--短信登录-->
+<div class="sign-form sign-sms" style="display:none;">
+    <div class="sign-slide-box">
+        <a class="logo" href="https://www.zhipin.com/" ka="header-logo">
+            <img src="https://static.zhipin.com/v2/web/geek/images/logo.png">
+            <div>
+                <p>找工作</p >
+                <p>BOSS直聘直接谈</p >
+            </div>
+        </a>
+        <ul>
+            <li>
+                <i class="icon"></i>
+                <span>沟通</span>
+                <span>在线职位及时沟通</span>
+            </li>
+            <li>
+                <i class="icon"></i>
+                <span>任性选</span>
+                <span>各大行业职位任你选</span>
+            </li>
+        </ul>
+    </div>
+    <div class="sign-content">
+        <div class="inner-box">
+            <h3 class="title">登录BOSS直聘</h3>
+            <form action="/wapi/zppassport/login/phone" method="post">
+                <div class="sign-tab"><span class="link-sms cur">短信登录</span><span class="link-scan">扫码登录</span></div>
+                <div class="tip-error tip-error-form"></div>
+                <div class="form-row row-select">
+                    <span class="dropdown-select"><i class="icon-select-arrow"></i><em class="text-select">+86</em><input type="hidden" name="regionCode" value="+86"/></span>
+                    <span class="ipt-wrap"><i class="icon-sign-phone"></i><input type="tel" class="ipt ipt-phone required" ka="signin-account" placeholder="手机号" name="phone"/></span>
+                    <div class="dropdown-menu">
+<ul>
+    <li data-val="+86"><span class="num">+86</span>中国大陆</li>
+    <li data-val="+852"><span class="num">+852</span>中国香港</li>
+    <li data-val="+853"><span class="num">+853</span>中国澳门</li>
+    <li data-val="+886"><span class="num">+886</span>中国台湾</li>
+    <li data-val="+1"><span class="num">+1</span>美国</li>
+    <li data-val="+81"><span class="num">+81</span>日本</li>
+    <li data-val="+44"><span class="num">+44</span>英国</li>
+    <li data-val="+82"><span class="num">+82</span>韩国</li>
+    <li data-val="+33"><span class="num">+33</span>法国</li>
+    <li data-val="+7"><span class="num">+7</span>俄罗斯</li>
+    <li data-val="+39"><span class="num">+39</span>意大利</li>
+    <li data-val="+65"><span class="num">+65</span>新加坡</li>
+    <li data-val="+63"><span class="num">+63</span>菲律宾</li>
+    <li data-val="+60"><span class="num">+60</span>马来西亚</li>
+    <li data-val="+64"><span class="num">+64</span>新西兰</li>
+    <li data-val="+34"><span class="num">+34</span>西班牙</li>
+    <li data-val="+95"><span class="num">+95</span>缅甸</li>
+    <li data-val="+230"><span class="num">+230</span>毛里求斯</li>
+    <li data-val="+263"><span class="num">+263</span>津巴布韦</li>
+    <li data-val="+20"><span class="num">+20</span>埃及</li>
+    <li data-val="+92"><span class="num">+92</span>巴基斯坦</li>
+    <li data-val="+880"><span class="num">+880</span>孟加拉国</li>
+</ul>                    </div>
+                    <div class="tip-error"></div>
+                </div>
+                <div class="form-row">
+                    <div class="row-code" id="loginVerrifyCode">
+                    </div>
+                    <div class="tip-error"></div>
+                </div>
+                <div class="form-row">
+                        <span class="ipt-wrap"><i class="icon-sign-sms"></i><input type="text" class="ipt ipt-sms required" ka="signup-sms" placeholder="短信验证码" name="phoneCode" maxlength="6"/><input
+                                type="hidden" name="smsType" value="1"/><button type="button" class="btn btn-sms" data-url="/wapi/zppassport/send/smsCode">发送验证码</button></span>
+                    <div class="tip-error"></div>
+                </div>
+                <div class="form-btn">
+                    <button type="submit" class="btn">登录</button>
+                </div>
+                    <div class="text-tip">没有账号 <a href="javascript:;" class="link-signup">立即注册</a></div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!--扫码登录-->
+<div class="sign-form sign-scan" style="display:none;">
+    <div class="sign-slide-box">
+        <a class="logo" href="https://www.zhipin.com/" ka="header-logo">
+            <img src="https://static.zhipin.com/v2/web/geek/images/logo.png">
+            <div>
+                <p>找工作</p >
+                <p>BOSS直聘直接谈</p >
+            </div>
+        </a>
+        <ul>
+            <li>
+                <i class="icon"></i>
+                <span>沟通</span>
+                <span>在线职位及时沟通</span>
+            </li>
+            <li>
+                <i class="icon"></i>
+                <span>任性选</span>
+                <span>各大行业职位任你选</span>
+            </li>
+        </ul>
+    </div>
+    <div class="sign-content">
+        <div class="inner-box">
+            <div class="tip-error tip-error-form"></div>
+            <div class="sign-tab"><span class="link-sms">短信登录</span><span class="link-scan cur">扫码登录</span></div>
+            <div class="qrcode-box">
+                <input type="hidden" class="uuid" value=""/>
+                <p><span>使用 BOSS直聘 APP 扫码登录</span><em>扫码帮助</em></p>
+                <div class="qrcodeimg-box">
+                    <div class="invalid-box">
+                        <p>请重新刷新二维码</p>
+                        <button class="btn">点击刷新</button>
+                    </div>
+                    <img src="" data-url="https://www.zhipin.com/wapi/zppassport/qrcode/dispatcher?qrId="/>
+                </div>
+                <div class="qrcode-tip"><span class="gray">知道了</span>Boss现在也可以使用密码和短信登录了</div>
+                <div class="hover-range-left"></div>
+                <div class="hover-range-right"></div>
+                <div class="sign-scan-help animation">
+                    <h4>扫码帮助</h4>
+                    <ul class="scan-help-tab">
+                        <li class="active">我是BOSS</li>
+                        <li>我是牛人</li>
+                    </ul>
+                    <div class="sub-title">我的&nbsp;&gt;&nbsp;登录网页版</div>
+                    <ul class="scan-help-content">
+                        <li class="help-boss active"></li>
+                        <li class="help-geek"></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-tip">没有账号 <a href="javascript:;" class="link-signup">立即注册</a></div>
+            <div class="login-step-box" >
+                <div class="user-photo">
+                    <img src="">
+                </div>
+                <div class="login-step-text">
+                    <h3 class="login-step-title">扫描成功</h3>
+                    <p class="login-step-detail">请在App端确认登录</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!--注册-->
+<div class="sign-form sign-register" style="display:block;">
+    <div class="sign-slide-box">
+        <a class="logo" href="https://www.zhipin.com/" ka="header-logo">
+            <img src="https://static.zhipin.com/v2/web/geek/images/logo.png">
+            <div>
+                <p>找工作</p >
+                <p>BOSS直聘直接谈</p>
+            </div>
+        </a>
+        <ul class="geek-slide ">
+            <li>
+                <i class="icon"></i>
+                <span>沟通</span>
+                <span>在线职位及时沟通</span>
+            </li>
+            <li>
+                <i class="icon"></i>
+                <span>任性选</span>
+                <span>各大行业职位任你选</span>
+            </li>
+        </ul>
+        <ul class="boss-slide hide">
+            <li>
+                <i class="icon"></i>
+                <span>招聘效果好</span>
+                <span>与职场牛人在线开聊</span>
+            </li>
+            <li>
+                <i class="icon"></i>
+                <span>更多在线牛人</span>
+                <span>入职速度快</span>
+            </li>
+            <li>
+                <i class="icon"></i>
+                <span>人才匹配度高</span>
+                <span>获取更精准的牛人</span>
+            </li>
+        </ul>
+    </div>
+    <div class="sign-content">
+        <div class="inner-box">
+            <h3 class="title">注册BOSS直聘</h3>
+            <form action="/wapi/zppassport/user/registered" method="post">
+                <input type="hidden" name="act" value="">
+                <input type="hidden" name="purpose" value="">
+                <h4></h4>
+                <div class="tip-error tip-error-form"></div>
+                <div class="form-row row-select">
+                    <span class="dropdown-select"><i class="icon-select-arrow"></i><em class="text-select">+86</em><input type="hidden" name="regionCode" value="+86"/></span>
+                    <span class="ipt-wrap"><i class="icon-sign-phone"></i><input type="tel" class="ipt ipt-phone required" ka="signin-account" placeholder="手机号" name="phone"/></span>
+                    <div class="dropdown-menu">
+<ul>
+    <li data-val="+86"><span class="num">+86</span>中国大陆</li>
+    <li data-val="+852"><span class="num">+852</span>中国香港</li>
+    <li data-val="+853"><span class="num">+853</span>中国澳门</li>
+    <li data-val="+886"><span class="num">+886</span>中国台湾</li>
+    <li data-val="+1"><span class="num">+1</span>美国</li>
+    <li data-val="+81"><span class="num">+81</span>日本</li>
+    <li data-val="+44"><span class="num">+44</span>英国</li>
+    <li data-val="+82"><span class="num">+82</span>韩国</li>
+    <li data-val="+33"><span class="num">+33</span>法国</li>
+    <li data-val="+7"><span class="num">+7</span>俄罗斯</li>
+    <li data-val="+39"><span class="num">+39</span>意大利</li>
+    <li data-val="+65"><span class="num">+65</span>新加坡</li>
+    <li data-val="+63"><span class="num">+63</span>菲律宾</li>
+    <li data-val="+60"><span class="num">+60</span>马来西亚</li>
+    <li data-val="+64"><span class="num">+64</span>新西兰</li>
+    <li data-val="+34"><span class="num">+34</span>西班牙</li>
+    <li data-val="+95"><span class="num">+95</span>缅甸</li>
+    <li data-val="+230"><span class="num">+230</span>毛里求斯</li>
+    <li data-val="+263"><span class="num">+263</span>津巴布韦</li>
+    <li data-val="+20"><span class="num">+20</span>埃及</li>
+    <li data-val="+92"><span class="num">+92</span>巴基斯坦</li>
+    <li data-val="+880"><span class="num">+880</span>孟加拉国</li>
+</ul>                    </div>
+                    <div class="tip-error"></div>
+                </div>
+                <div class="form-row">
+                    <div class="row-code" id="regVerrifyCode"></div>
+                    <div class="tip-error"></div>
+                </div>
+
+                <div class="form-row">
+                  <span class="ipt-wrap"><i class="icon-sign-sms"></i>
+                      <input type="text" class="ipt ipt-sms required" ka="signup-sms" placeholder="短信验证码" name="phoneCode" maxlength="6"/>
+                      <input type="hidden" name="smsType" value="2"/>
+                      <button type="button" class="btn btn-sms" data-url="/wapi/zppassport/send/smsCode">发送验证码</button>
+                  </span>
+                    <div class="tip-error"></div>
+                </div>
+                <div class="form-btn">
+                    <button type="submit" class="btn">登录/注册</button>
+                </div>
+                <div class="text-tip">
+                    <div class="tip-error"></div>
+                    <input type="checkbox" class="agree-policy" name="policy">已阅读并同意BOSS直聘<a href="https://about.zhipin.com/agreement?id=registerprotocol" ka="link-privacy1" class="user-agreement" target="_blank">《用户协议》</a>
+                    <a href="https://about.zhipin.com/agreement?id=personalinfopro" ka="link-privacy2" class="user-agreement" target="_blank">《隐私政策》</a>，允许BOSS直聘统一管理本人账号信息<br/>
+                    已有账号<a href="javascript:;" class="link-signin">直接登录</a>
+                </div>
+            </form>
+        </div>
+        <div class="btn-switch ewm-switch">
+            <div class="switch-tip">微信极速注册<i class="icon-triangle"></i></div>
+        </div>
+    </div>
+</div>
+
+<!--扫码小程序注册-->
+<div class="sign-form sign-miniapp" style="display: none;">
+    <div class="sign-slide-box">
+        <a class="logo" href="https://www.zhipin.com/" ka="header-logo">
+            <img src="https://static.zhipin.com/v2/web/geek/images/logo.png">
+            <div>
+                <p>找工作</p >
+                <p>BOSS直聘直接谈</p >
+            </div>
+        </a>
+        <ul>
+            <li>
+                <i class="icon"></i>
+                <span>沟通</span>
+                <span>在线职位及时沟通</span>
+            </li>
+            <li>
+                <i class="icon"></i>
+                <span>任性选</span>
+                <span>各大行业职位任你选</span>
+            </li>
+        </ul>
+    </div>
+    <div class="sign-content">
+        <div class="inner-box">
+            <input type="hidden" class="scene" value="b1795c172d324e499dbfd228b99a66e4"/>
+            <h4>微信快速注册</h4>
+            <div class="qrcodeimg-box">
+                <div class="invalid-box">
+                    <p>请重新刷新二维码</p>
+                    <button class="btn">点击刷新</button>
+                </div>
+                <img src="" data-url="https://www.zhipin.com/wapi/zppassport/qrcode/dispatcher?qrId=b1795c172d324e499dbfd228b99a66e4">
+            </div>
+            <p class="sign-tip">请用微信“扫一扫”扫描上方二维码<br/>进入快捷注册</p>
+            <div class="text-tip">已有账号 <a href="javascript:;" class="link-signin">立即登录</a></div>
+        </div>
+        <div class="btn-switch phone-switch">
+            <div class="switch-tip">手机号注册在这里<i class="icon-triangle"></i></div>
+        </div>
+    </div>
+</div>
+
+<!--扫码小程序注册成功-->
+<div class="sign-form sign-succ">
+    <h3 class="title">注册BOSS直聘</h3>
+    <img class="img-succ" src="https://static.zhipin.com/zhipin-geek-seo/v5496/web/geek/images/success.png"/>
+    <p>注册成功，即将跳转完善流程</p>
+    <div class="btn-switch phone-switch"></div>
+</div>
+
+<!--注册成功完善简历-->
+<div class="sign-form sign-welcome">
+    <h3 class="title">欢迎来到BOSS直聘</h3>
+    <div class="welcome-box">
+        <div class="welcome-text">
+            <b>快速完善简历</b>
+            <p>做好与Boss对话前的准备吧。</p>
+        </div>
+        <img src="https://static.zhipin.com/v2/web/geek/images/icon-sign-welcome.png" alt=""/>
+        <div class="form-btn"><a ka="registe-complete" href="/web/geek/guide" class="btn">开始完善</a>
+        </div>
+        <div class="count-down"><em class="num">3s</em> 后自动跳转</div>
+    </div>
+</div>    </div>
+
+    </div>
+
+</body>
+<script src="https://static.zhipin.com/library/js/lib/jquery-1.12.2.min.js" crossorigin="anonymous"></script>
+<script src="https://static.zhipin.com/zhipin-geek-seo/v5496/web/geek/js/main.js"></script>
+<input type="hidden" id="page_key_name" value="cpc_company_intro" />
+<script>
+    function get_share_datas_from_html_inapp() {
+        var shid = "shdefault",
+                urlShid,
+                urlSid,
+                pk = "pkdefault",
+                pp = "ppdefault",
+                pkn = (typeof _PK != 'undefined' ? _PK : document.getElementById("page_key_name")),
+                getQueryString = function(name) {
+                    var reg = new RegExp("(^|&)" + name + "=([^&]*)(&|$)"),
+                            r = window.location.search.substr(1).match(reg);
+                    if (r != null) {
+                        return unescape(r[2])
+                    }
+                    return null;
+                };
+        urlShid = getQueryString("shid");
+        urlSid = getQueryString("sid");
+        if (urlShid) {
+            shid = urlShid;
+        } else if (urlSid) {
+            shid = urlSid;
+        }
+        if (pkn) {
+            var pknVal = pkn.value;
+            if (pknVal) {
+                var pkArray = pknVal.split("|");
+                if (pkArray.length == 1) {
+                    pk = pkArray[0];
+                } else if (pkArray.length >= 2) {
+                    pk = pkArray[0];
+                    pp = pkArray[1];
+                }
+            }
+        }
+        var ret = [];
+        ret["shid"] = shid;
+        ret["pk"] = pk;
+        ret["pp"] = pp;
+        return ret;
+    }
+    function getQueryString(name)
+    {
+        var reg = new RegExp("(^|&)"+ name +"=([^&]*)(&|$)");
+        var r = window.location.search.substr(1).match(reg);
+        if(r!=null)return  unescape(r[2]); return null;
+    }
+</script>
+<script>
+    var _hmt = _hmt || [];
+    (function() {
+        var hm = document.createElement("script");
+        hm.src = "//hm.baidu.com/hm.js?194df3105ad7148dcf2b98a91b5e727a";
+        var s = document.getElementsByTagName("script")[0];
+        s.parentNode.insertBefore(hm, s);
+    })();
+</script>
+<script>
+    var _T = _T || []
+    ;(function () {
+        var e = document.createElement('script')
+        e.crossOrigin = 'Anonymous'
+        e.src = 'https://static.zhipin.com/assets/sdk/ka/ka.v2.min.js'
+        var t = document.getElementsByTagName('script')[0]
+        t.parentNode.insertBefore(e, t)
+    })()
+</script>
+<script type="application/ld+json">
+    {
+        "@context": "https://zhanzhang.baidu.com/contexts/cambrian.jsonld",
+        "@id": "https://www.zhipin.com/gongsi/2b641237f5d49a280X162Ny0.html",
+        "title": "「得力集团招聘」-BOSS直聘",
+        "images": ["https://img.bosszhipin.com/beijin/upload/com/img/20220906/f1ad6e49b83d737b4b2e67665826e92eea1ca857dffa5479bf04e4a8747b72ca60f1409d864b62cd.png?x-oss-process=image/auto-orient,1/watermark,size_18,t_50,color_FFFFFF,text_QOacrOWbvueUseivpeWFrOWPuOazqOWGjOeUqOaIt-S4iuS8oA==,type_ZHJvaWRzYW5zZmFsbGJhY2s?x-oss-process=image/resize,m_pad,w_600,h_400,color_FFFFFF"],
+        "description": "BOSS直聘为求职者提供2026年最新得力集团招聘，更有得力集团的公司简介、公司地址、产品介绍、公司环境、CEO高管资料以及在线的BOSS们，得力集团正在线直聘164条职位，找工作就登录BOSS直聘网站或APP，直接与Boss开聊吧！",
+        "upDate": "2026-11-16T17:34:04"
+    }
+</script>
+
+</html>

@@ -1,0 +1,285 @@
+{
+  "started": "2026-11-21T18:10:47",
+  "finished": "2026-11-21T18:17:20",
+  "elapsed_seconds": 393.4,
+  "total_accepted": 21,
+  "directions": [
+    {
+      "direction": "大模型算法",
+      "quota": 10,
+      "counters": {
+        "search_raw": 15,
+        "filtered": 1,
+        "detail_ok": 1,
+        "accepted": 1,
+        "gap": 9,
+        "written": 1
+      },
+      "accepted": [
+        {
+          "title": "多模态/大模型标注评测师",
+          "company": "卓越际联科技有限公司",
+          "quality": 64,
+          "authenticity": "可信"
+        }
+      ],
+      "rejected": [
+        {
+          "job_id": "836591dea2cc988e0nN_39S5GVVU",
+          "title": "大模型算法",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "197670fd1aa751930nxz09i-GFRS",
+          "title": "【日常】多模态大模型算法实习生",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "a7942bc01f59d6110nx-29W-FVpS",
+          "title": "大模型算法",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "2f0ffbe1c52182a30nx83N26GFBT",
+          "title": "大模型算法",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "b0835e1087728c040nNy3tS7F1BW",
+          "title": "大模型算法",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "a658551ace906f4b0nx80tS0FFVQ",
+          "title": "大模型算法",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "cd259537c748f0950nxz2Nu1F1dW",
+          "title": "大模型算法",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "65f00b1efb8340950n163Ny7EFZY",
+          "title": "大模型算法",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "cca38058732c61d103Vz3dy8FFJX",
+          "title": "大模型算法",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "381f2e2a601beac90nB52Ni6EltT",
+          "title": "大模型算法",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "9e9336abb7880ea50nx73t-5F1BY",
+          "title": "大模型算法",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "ff8f042c563275430nxy2t24FlVT",
+          "title": "AI大模型评测管理-poc-wiki",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "29caafca5444c2710nJ_3Nu8GFdU",
+          "title": "大模型算法  早九晚六双休8h",
+          "reason": "历史已抓过"
+        },
+        {
+          "job_id": "00cc4c38c5975dba0nxz29y9GVZZ",
+          "title": "大模型算法实习生",
+          "reason": "历史已抓过"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "direction": "AI应用开发",
+      "quota": 10,
+      "counters": {
+        "search_raw": 15,
+        "filtered": 15,
+        "detail_ok": 13,
+        "accepted": 10,
+        "gap": 0,
+        "written": 10
+      },
+      "accepted": [
+        {
+          "title": "AI应用开发 / 企业数字化AI工程师",
+          "company": "钦浩数科（北京）科技有限公司",
+          "quality": 95,
+          "authenticity": "待核验"
+        },
+        {
+          "title": "AI解决方案专员/AI流程优化专员/AI应用开发",
+          "company": "吉客印（郑州）数字科技有限公司",
+          "quality": 93,
+          "authenticity": "可信"
+        },
+        {
+          "title": "ai应用开发工程师",
+          "company": "北京活力宝科技有限公司",
+          "quality": 72,
+          "authenticity": "待核验"
+        },
+        {
+          "title": "高级AI应用开发工程师",
+          "company": "长沙旭阿科技服务有限公司",
+          "quality": 95,
+          "authenticity": "可信"
+        },
+        {
+          "title": "AI人工智能应用开发工程师（驻点：贺州）",
+          "company": "广西金普威信息系统有限公司",
+          "quality": 90,
+          "authenticity": "可信"
+        },
+        {
+          "title": "AI应用开发",
+          "company": "上海大盛通慧软件科技有限公司",
+          "quality": 94,
+          "authenticity": "可信"
+        },
+        {
+          "title": "AI 工程师（AI 应用开发工程师）",
+          "company": "得力集团有限公司",
+          "quality": 98,
+          "authenticity": "可信"
+        },
+        {
+          "title": "AI应用开发实习生",
+          "company": "领客国际教育咨询（浙江）有限公司",
+          "quality": 84,
+          "authenticity": "可信"
+        },
+        {
+          "title": "AI应用开发",
+          "company": "成都蜀俊博凌科技有限公司",
+          "quality": 78,
+          "authenticity": "待核验"
+        },
+        {
+          "title": "AI应用开发",
+          "company": "华为技术有限公司",
+          "quality": 20,
+          "authenticity": "待核验"
+        }
+      ],
+      "rejected": [
+        {
+          "job_id": "fc7d11a1435dfa3b0nx52dW9FVVY",
+          "title": "AI应用开发",
+          "reason": "真实性可疑，不入表"
+        },
+        {
+          "job_id": "9ace8a146ad63e1a03Z-3d--EVZR",
+          "title": "AI应用开发",
+          "reason": "超出方向配额"
+        },
+        {
+          "job_id": "1ff4de509a4f482f0nx93N-9FlVX",
+          "title": "AI应用开发",
+          "reason": "超出方向配额"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "direction": "AI产品经理",
+      "quota": 10,
+      "counters": {
+        "search_raw": 15,
+        "filtered": 15,
+        "detail_ok": 13,
+        "accepted": 10,
+        "gap": 0,
+        "written": 10
+      },
+      "accepted": [
+        {
+          "title": "AI产品运营-业务提效方向",
+          "company": "光合新知（北京）信息技术有限公司",
+          "quality": 65,
+          "authenticity": "可信"
+        },
+        {
+          "title": "ai产品经理",
+          "company": "华策智途（杭州）信息技术咨询有限责任公司",
+          "quality": 77,
+          "authenticity": "待核验"
+        },
+        {
+          "title": "AI产品经理",
+          "company": "潮州哈奇科技有限责任公司",
+          "quality": 88,
+          "authenticity": "可信"
+        },
+        {
+          "title": "AI产品经理",
+          "company": "武汉绿妆时代科技发展有限公司",
+          "quality": 20,
+          "authenticity": "待核验"
+        },
+        {
+          "title": "AI 产品经理｜ 共创AI 能把学习变成什么样",
+          "company": "浙江精准学科技有限公司",
+          "quality": 94,
+          "authenticity": "可信"
+        },
+        {
+          "title": "AI 产品经理（智能体平台）",
+          "company": "杭州拿智科技有限公司",
+          "quality": 84,
+          "authenticity": "可信"
+        },
+        {
+          "title": "AI产品销售+ 接受无经验 +带薪培训",
+          "company": "万商云集（成都）科技股份有限公司",
+          "quality": 15,
+          "authenticity": "待核验"
+        },
+        {
+          "title": "ai产品经理",
+          "company": "西藏威盾数据有限公司",
+          "quality": 93,
+          "authenticity": "可信"
+        },
+        {
+          "title": "ai产品经理",
+          "company": "杭州太初演化智能科技有限公司",
+          "quality": 95,
+          "authenticity": "可信"
+        },
+        {
+          "title": "ai产品经理",
+          "company": "湖南亿都控股有限公司",
+          "quality": 97,
+          "authenticity": "可信"
+        }
+      ],
+      "rejected": [
+        {
+          "job_id": "ac0fb2493a198cf50nN52N6_FlJZ",
+          "title": "ai产品经理",
+          "reason": "真实性可疑，不入表"
+        },
+        {
+          "job_id": "e07828a82079e59d03192tq7E1NQ",
+          "title": "ai产品经理",
+          "reason": "真实性可疑，不入表"
+        },
+        {
+          "job_id": "7cfe97cec38060280nx40t25E1NY",
+          "title": "AI产品经理（校招）",
+          "reason": "超出方向配额"
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

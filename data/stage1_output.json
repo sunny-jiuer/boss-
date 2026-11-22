@@ -1,0 +1,86 @@
+{
+  "run_date": "2026-11-21",
+  "direction": "大模型算法",
+  "records": [
+    {
+      "job_id": "cd259537c748f0950nxz2Nu1F1dW",
+      "title": "大模型算法",
+      "salary": "6-8K",
+      "jd": "岗位职责：\n1、负责大模型核心算法的研究与优化，涵盖预训练、微调及推理加速等关键环节；\n2、构建高效的大模型训练与评估体系，解决模型在垂直领域落地中的可控性与效率问题；\n3、开发基于⼤模型的⼯具链与应⽤接口，支持上层业务场景的快速迭代与创新；\n4、跟踪人⼯智能前沿技术动态，推动大模型技术在多模态、长上下文等方向的技术突破。\n\n任职要求：\n1、具备扎实的深度学习理论基础，熟悉Transformer架构及主流大模型（如LLaMA、Qwen等）的原理与实现；\n2、熟练掌握Python/C++编程语言，精通PyTorch或TensorFlow等至少一种深度学习框架；\n3、拥有大模型全参微调、LoRA/P-Tuning等参数高效微调技术的实际项目经验；\n4、具备良好的英文文献阅读能力，能够快速理解并复现业界最新研究成果。",
+      "company": "智火",
+      "company_id": "7750cbcef3b0534c1X142di_FA~~",
+      "company_intro": "智火成立于2011年，多年来稳步发展，在创意整合数字营销、技术开发、高端网站建设、企业影像服务方面拥有丰富的经验，至今已服务涵盖十几个行业、大中小规模的近千家企业客户，服务范围覆盖全国200多个城市。公司总部位于上海，在南京、徐州等地建有多家分支机构。",
+      "city": "徐州",
+      "area": "云龙区",
+      "exp": "1-3年",
+      "degree": "硕士",
+      "skills": [],
+      "job_url": "https://www.zhipin.com/job_detail/cd259537c748f0950nxz2Nu1F1dW.html",
+      "company_url": "https://www.zhipin.com/gongsi/7750cbcef3b0534c1X142di_FA~~.html",
+      "direction": "大模型算法",
+      "first_seen": "2026-11-21",
+      "jd_truncated": false
+    },
+    {
+      "job_id": "a7942bc01f59d6110nx-29W-FVpS",
+      "title": "大模型算法",
+      "salary": "10-11K",
+      "jd": "Ai智能体方面的人才，具体面谈",
+      "company": "创艺汇",
+      "company_id": "d5a11f114c3bf5281XR-2N-1E1c~",
+      "company_intro": "创艺汇始创于2018年，隶属于高梵少儿旗下池州第一家高端品牌旗舰店，全国连锁加盟店逾百家。我们主张“知识改变路径、素养决定圈层”，聚焦少儿科创、美术、书法、语言、舞蹈素质教育赛道，全力打造一站式、立体式、融合式、情景式、舞台式教育平台，致力于用完善的教学体系、专业的师资力量、丰富的教学内容打造最强有力的艺术培训高端品牌。",
+      "city": "池州",
+      "area": "贵池区",
+      "exp": "1-3年",
+      "degree": "本科",
+      "skills": [],
+      "job_url": "https://www.zhipin.com/job_detail/a7942bc01f59d6110nx-29W-FVpS.html",
+      "company_url": "https://www.zhipin.com/gongsi/d5a11f114c3bf5281XR-2N-1E1c~.html",
+      "direction": "大模型算法",
+      "first_seen": "2026-11-21",
+      "jd_truncated": false
+    },
+    {
+      "job_id": "b0835e1087728c040nNy3tS7F1BW",
+      "title": "大模型算法",
+      "salary": "10-15K",
+      "jd": "AI 大模型软件研发（交付岗）\n\n我们在做基于 GPT 大模型的 AI 智能体、知识库软件项目，面向商家客户交付 AI 系统，现招聘研发⼈员。\n\n⼯作内容\n\n使⽤ ChatGPT API，开发 AI 应用、知识库 RAG、自动化智能体\n负责项⽬开发、部署、交付验收，输出可用软件\n测试调优提示词、模型链路，解决 AI 输出异常问题\n做新技术预研，搭建 POC 原型，沉淀交付方案\n\n希望你：\n\n会 Python，有 API 开发基础；用过 GPT API、LangChain 优先\n做过大模型相关项目原型，懂 RAG / 提示词工程\n有交付思维，能完整做完一个项目，有问题主动排查\n热爱 AI，喜欢动手落地，不局限于纸上研究\n\n加分项：独立上线过 AI 工具、智能体项目、懂前端基础",
+      "company": "开封市知维互联网技术",
+      "company_id": "7ace1ff8d07fe5081HB93NS8E1M~",
+      "company_intro": "开封市知维互联网技术有限公司成立于2024年，是一家专注全国实体商家线上营销服务的专业机构，聚焦巨量引擎广告旗下的巨量广告、巨量本地推投放领域，为全行业提供从策略咨询、技能培训到代运营管理的全链条解决方案",
+      "city": "开封",
+      "area": "龙亭区",
+      "exp": "经验不限",
+      "degree": "大专",
+      "skills": [],
+      "job_url": "https://www.zhipin.com/job_detail/b0835e1087728c040nNy3tS7F1BW.html",
+      "company_url": "https://www.zhipin.com/gongsi/7ace1ff8d07fe5081HB93NS8E1M~.html",
+      "direction": "大模型算法",
+      "first_seen": "2026-11-21",
+      "jd_truncated": false
+    }
+  ],
+  "rejected": [
+    {
+      "job_id": "836591dea2cc988e0nN_39S5GVVU",
+      "title": "大模型算法",
+      "reason": "历史已抓过"
+    },
+    {
+      "job_id": "197670fd1aa751930nxz09i-GFRS",
+      "title": "【日常】多模态大模型算法实习生",
+      "reason": "历史已抓过"
+    },
+    {
+      "job_id": "a658551ace906f4b0nx80tS0FFVQ",
+      "title": "大模型算法",
+      "reason": "历史已抓过"
+    }
+  ],
+  "errors": [],
+  "counters": {
+    "search_raw": 30,
+    "filtered": 27,
+    "detail_ok": 3
+  }
+}
